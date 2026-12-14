@@ -1,239 +1,239 @@
 # Obscur — rapport du pipeline
 
-Généré le 2026-12-07T12:44:30.996Z. Fenêtre de vues : mois de 2026-11 (dump pageview_complete).
+Généré le 2026-12-14T18:37:11.931Z. Fenêtre de vues : mois de 2026-11 (dump pageview_complete).
 
 ## Synthèse
 
 - Catégories traitées : 226 / 226
 - Éligibles au calendrier : 226
-- Membres au total : 191440
+- Membres au total : 191433
 - Jours de calendrier produits : 365
-- Réponses évidentes acceptées : 1802 / 1805 (refus dans 3 catégories, voir plus bas)
+- Réponses évidentes acceptées : 1691 / 1693 (refus dans 2 catégories, voir plus bas)
 
 ## Catégories
 
 | id | type | taille | min | retirés | absents | vues min / méd. / max | Fantôme | Confid. | Connu | Grand public | éligible | durée |
 |---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|:---:|---:|
-| fromages-francais | ouverte | 365 | 100 | 5 | 0 | 1 / 114 / 15485 | 45 | 197 | 122 | 1 | ✅ | 37 s |
-| plats-francais | ouverte | 396 | 100 | 0 | 0 | 2 / 569 / 11223 | 4 | 127 | 264 | 1 | ✅ | 3 s |
+| fromages-francais | ouverte | 365 | 100 | 5 | 0 | 1 / 114 / 15485 | 45 | 197 | 122 | 1 | ✅ | 55 s |
+| plats-francais | ouverte | 396 | 100 | 0 | 0 | 2 / 569 / 11223 | 4 | 127 | 264 | 1 | ✅ | 4 s |
 | patisseries-et-desserts | ouverte | 901 | 100 | 2 | 2 | 2 / 150 / 10898 | 55 | 516 | 330 | 0 | ✅ | 12 s |
 | pates-alimentaires | ouverte | 177 | 40 | 3 | 0 | 10 / 132 / 5373 | 11 | 104 | 62 | 0 | ✅ | 2 s |
 | cepages | ouverte | 540 | 150 | 3 | 0 | 1 / 27 / 2493 | 184 | 292 | 64 | 0 | ✅ | 6 s |
-| vins-aoc-france | ouverte | 474 | 150 | 1 | 0 | 2 / 116 / 2936 | 50 | 310 | 114 | 0 | ✅ | 33 s |
-| gares-de-france | ouverte | 4643 | 500 | 0 | 9 | 1 / 21 / 3224 | 1764 | 2775 | 104 | 0 | ✅ | 37 s |
-| stations-metro-paris | ouverte | 377 | 250 | 3 | 0 | 35 / 275 / 2535 | 0 | 187 | 190 | 0 | ✅ | 11 s |
-| stations-de-ski-france | ouverte | 219 | 100 | 0 | 0 | 1 / 142 / 4413 | 12 | 126 | 81 | 0 | ✅ | 83 s |
-| cols-de-france | ouverte | 670 | 200 | 0 | 0 | 1 / 25 / 1285 | 228 | 411 | 31 | 0 | ✅ | 83 s |
-| sommets-2000-france | ouverte | 631 | 200 | 0 | 0 | 2 / 27 / 10308 | 189 | 398 | 44 | 0 | ✅ | 83 s |
-| cours-d-eau-france | ouverte | 3720 | 500 | 0 | 4 | 1 / 17 / 9975 | 1799 | 1760 | 161 | 0 | ✅ | 18 s |
-| monuments-historiques-lyon | ouverte (locale) | 91 | 60 | 0 | 0 | 5 / 124 / 4544 | 3 | 63 | 25 | 0 | ✅ | 5 s |
-| stations-metro-lyon | ouverte (locale) | 49 | 30 | 2 | 0 | 49 / 92 / 1142 | 0 | 47 | 2 | 0 | ✅ | 1 s |
-| communes-auvergne-rhone-alpes | ouverte (locale) | 4025 | 1000 | 0 | 0 | 20 / 122 / 25980 | 0 | 3195 | 825 | 5 | ✅ | 18 s |
-| communes-bretagne | ouverte (locale) | 1202 | 500 | 0 | 0 | 37 / 204 / 15481 | 0 | 747 | 454 | 1 | ✅ | 3 s |
-| communes-normandie | ouverte (locale) | 2644 | 1000 | 0 | 0 | 14 / 70 / 17520 | 5 | 2346 | 290 | 3 | ✅ | 48 s |
-| communes-occitanie | ouverte (locale) | 4446 | 1000 | 0 | 0 | 13 / 88 / 24558 | 18 | 3743 | 681 | 4 | ✅ | 12 s |
-| communes-nouvelle-aquitaine | ouverte (locale) | 4299 | 1000 | 0 | 1 | 1 / 86 / 18731 | 8 | 3708 | 577 | 6 | ✅ | 378 s |
-| communes-paca | ouverte (locale) | 946 | 500 | 0 | 0 | 27 / 279 / 22238 | 0 | 469 | 474 | 3 | ✅ | 205 s |
-| communes-hauts-de-france | ouverte (locale) | 3782 | 1000 | 0 | 0 | 11 / 75 / 16681 | 6 | 3325 | 449 | 2 | ✅ | 117 s |
-| communes-grand-est | ouverte (locale) | 5157 | 1000 | 0 | 0 | 12 / 65 / 19989 | 29 | 4681 | 442 | 5 | ✅ | 50 s |
-| communes-pays-de-la-loire | ouverte (locale) | 1228 | 500 | 0 | 0 | 19 / 127 / 21888 | 0 | 928 | 297 | 3 | ✅ | 73 s |
-| communes-ile-de-france | ouverte (locale) | 1266 | 500 | 0 | 0 | 38 / 251 / 102967 | 0 | 663 | 599 | 4 | ✅ | 73 s |
-| communes-centre-val-de-loire | ouverte (locale) | 1754 | 500 | 0 | 0 | 18 / 93 / 16048 | 0 | 1484 | 267 | 3 | ✅ | 70 s |
-| communes-bourgogne-franche-comte | ouverte (locale) | 3685 | 1000 | 0 | 0 | 13 / 64 / 14228 | 9 | 3403 | 271 | 2 | ✅ | 51 s |
-| peintres-francais-xixe | ouverte | 5841 | 1000 | 0 | 3 | 1 / 24 / 21721 | 1911 | 3638 | 284 | 8 | ✅ | 105 s |
-| films-francais-annees-1990 | ouverte | 1706 | 500 | 1 | 1 | 1 / 88 / 40435 | 202 | 1077 | 420 | 7 | ✅ | 43 s |
-| films-americains-annees-1980 | ouverte | 2249 | 500 | 1 | 1 | 1 / 92 / 54034 | 232 | 1424 | 589 | 4 | ✅ | 15 s |
-| series-francaises | ouverte | 2082 | 300 | 0 | 2 | 1 / 252 / 349372 | 37 | 1046 | 969 | 30 | ✅ | 54 s |
-| jeux-video-1998 | ouverte | 512 | 200 | 0 | 9 | 1 / 17 / 42329 | 251 | 237 | 23 | 1 | ✅ | 4 s |
-| albums-rap-francais | ouverte | 584 | 200 | 0 | 3 | 1 / 92 / 2408 | 61 | 408 | 115 | 0 | ✅ | 43 s |
-| jeux-de-societe | ouverte | 579 | 300 | 0 | 1 | 1 / 38 / 7532 | 153 | 349 | 77 | 0 | ✅ | 10 s |
-| instruments-de-musique | ouverte | 1434 | 300 | 0 | 1 | 1 / 68 / 7471 | 169 | 982 | 283 | 0 | ✅ | 14 s |
-| langages-de-programmation | ouverte | 528 | 300 | 1 | 2 | 1 / 29 / 16499 | 196 | 273 | 57 | 2 | ✅ | 9 s |
-| marques-automobiles | ouverte | 1199 | 300 | 0 | 1 | 2 / 64 / 26981 | 210 | 714 | 270 | 5 | ✅ | 6 s |
-| oeuvres-victor-hugo | ouverte | 67 | 40 | 0 | 0 | 20 / 337 / 46603 | 0 | 32 | 31 | 4 | ✅ | 2 s |
-| romans-jules-verne | ouverte | 114 | 40 | 0 | 0 | 3 / 100 / 4637 | 13 | 78 | 23 | 0 | ✅ | 9 s |
-| mythologie-grecque | ouverte | 1082 | 300 | 3 | 2 | 1 / 76 / 45707 | 229 | 533 | 308 | 12 | ✅ | 47 s |
-| oiseaux | ouverte | 3284 | 300 | 0 | 1 | 1 / 20 / 78082 | 1419 | 1523 | 337 | 5 | ✅ | 57 s |
-| races-de-chiens | ouverte | 459 | 200 | 0 | 0 | 1 / 476 / 10906 | 4 | 139 | 316 | 0 | ✅ | 38 s |
-| dinosaures | ouverte | 1197 | 300 | 0 | 0 | 2 / 19 / 5217 | 522 | 634 | 41 | 0 | ✅ | 7 s |
-| lunes-systeme-solaire | ouverte | 288 | 60 | 0 | 0 | 2 / 12 / 10572 | 174 | 98 | 16 | 0 | ✅ | 3 s |
+| vins-aoc-france | ouverte | 474 | 150 | 1 | 0 | 2 / 116 / 2936 | 50 | 310 | 114 | 0 | ✅ | 52 s |
+| gares-de-france | ouverte | 4643 | 500 | 0 | 9 | 1 / 21 / 3224 | 1764 | 2775 | 104 | 0 | ✅ | 97 s |
+| stations-metro-paris | ouverte | 377 | 250 | 3 | 0 | 35 / 275 / 2535 | 0 | 187 | 190 | 0 | ✅ | 12 s |
+| stations-de-ski-france | ouverte | 220 | 100 | 0 | 0 | 1 / 142 / 4413 | 13 | 126 | 81 | 0 | ✅ | 3 s |
+| cols-de-france | ouverte | 671 | 200 | 0 | 0 | 1 / 25 / 1285 | 228 | 412 | 31 | 0 | ✅ | 44 s |
+| sommets-2000-france | ouverte | 631 | 200 | 0 | 0 | 2 / 27 / 10308 | 189 | 398 | 44 | 0 | ✅ | 44 s |
+| cours-d-eau-france | ouverte | 3720 | 500 | 0 | 4 | 1 / 17 / 9975 | 1799 | 1760 | 161 | 0 | ✅ | 60 s |
+| monuments-historiques-lyon | ouverte (locale) | 91 | 60 | 0 | 0 | 5 / 124 / 4544 | 3 | 63 | 25 | 0 | ✅ | 2 s |
+| stations-metro-lyon | ouverte (locale) | 49 | 30 | 2 | 0 | 49 / 92 / 1142 | 0 | 47 | 2 | 0 | ✅ | 3 s |
+| communes-auvergne-rhone-alpes | ouverte (locale) | 4025 | 1000 | 0 | 0 | 20 / 122 / 25980 | 0 | 3195 | 825 | 5 | ✅ | 64 s |
+| communes-bretagne | ouverte (locale) | 1201 | 500 | 0 | 1 | 37 / 204 / 15481 | 0 | 747 | 453 | 1 | ✅ | 9 s |
+| communes-normandie | ouverte (locale) | 2644 | 1000 | 0 | 0 | 14 / 70 / 17520 | 5 | 2346 | 290 | 3 | ✅ | 55 s |
+| communes-occitanie | ouverte (locale) | 4446 | 1000 | 0 | 0 | 13 / 88 / 24558 | 18 | 3743 | 681 | 4 | ✅ | 66 s |
+| communes-nouvelle-aquitaine | ouverte (locale) | 4299 | 1000 | 0 | 1 | 1 / 86 / 18731 | 8 | 3708 | 577 | 6 | ✅ | 64 s |
+| communes-paca | ouverte (locale) | 946 | 500 | 0 | 0 | 27 / 279 / 22238 | 0 | 469 | 474 | 3 | ✅ | 7 s |
+| communes-hauts-de-france | ouverte (locale) | 3782 | 1000 | 0 | 0 | 11 / 75 / 16681 | 6 | 3325 | 449 | 2 | ✅ | 58 s |
+| communes-grand-est | ouverte (locale) | 5157 | 1000 | 0 | 0 | 12 / 65 / 19989 | 29 | 4681 | 442 | 5 | ✅ | 276 s |
+| communes-pays-de-la-loire | ouverte (locale) | 1228 | 500 | 0 | 0 | 19 / 127 / 21888 | 0 | 928 | 297 | 3 | ✅ | 129 s |
+| communes-ile-de-france | ouverte (locale) | 1266 | 500 | 0 | 0 | 38 / 251 / 102967 | 0 | 663 | 599 | 4 | ✅ | 4 s |
+| communes-centre-val-de-loire | ouverte (locale) | 1754 | 500 | 0 | 0 | 18 / 93 / 16048 | 0 | 1484 | 267 | 3 | ✅ | 509 s |
+| communes-bourgogne-franche-comte | ouverte (locale) | 3685 | 1000 | 0 | 0 | 13 / 64 / 14228 | 9 | 3403 | 271 | 2 | ✅ | 23 s |
+| peintres-francais-xixe | ouverte | 5841 | 1000 | 0 | 0 | 1 / 24 / 21721 | 1911 | 3638 | 284 | 8 | ✅ | 135 s |
+| films-francais-annees-1990 | ouverte | 1706 | 500 | 1 | 1 | 1 / 88 / 40435 | 202 | 1077 | 420 | 7 | ✅ | 128 s |
+| films-americains-annees-1980 | ouverte | 2249 | 500 | 1 | 2 | 1 / 92 / 54034 | 232 | 1423 | 590 | 4 | ✅ | 38 s |
+| series-francaises | ouverte | 2082 | 300 | 0 | 0 | 1 / 252 / 349372 | 37 | 1046 | 969 | 30 | ✅ | 130 s |
+| jeux-video-1998 | ouverte | 512 | 200 | 0 | 9 | 1 / 17 / 42329 | 251 | 237 | 23 | 1 | ✅ | 1 s |
+| albums-rap-francais | ouverte | 584 | 200 | 0 | 4 | 1 / 92 / 2408 | 61 | 408 | 115 | 0 | ✅ | 53 s |
+| jeux-de-societe | ouverte | 579 | 300 | 0 | 1 | 1 / 38 / 7532 | 153 | 349 | 77 | 0 | ✅ | 2272 s |
+| instruments-de-musique | ouverte | 1435 | 300 | 0 | 1 | 1 / 68 / 7471 | 170 | 982 | 283 | 0 | ✅ | 2157 s |
+| langages-de-programmation | ouverte | 528 | 300 | 1 | 2 | 1 / 29 / 16499 | 196 | 273 | 57 | 2 | ✅ | 2034 s |
+| marques-automobiles | ouverte | 1199 | 300 | 0 | 0 | 2 / 64 / 26981 | 210 | 714 | 270 | 5 | ✅ | 128 s |
+| oeuvres-victor-hugo | ouverte | 67 | 40 | 0 | 0 | 20 / 337 / 46603 | 0 | 32 | 31 | 4 | ✅ | 2044 s |
+| romans-jules-verne | ouverte | 114 | 40 | 0 | 0 | 3 / 100 / 4637 | 13 | 78 | 23 | 0 | ✅ | 126 s |
+| mythologie-grecque | ouverte | 1082 | 300 | 3 | 3 | 1 / 76 / 45707 | 229 | 533 | 308 | 12 | ✅ | 5 s |
+| oiseaux | ouverte | 3284 | 300 | 0 | 12 | 1 / 20 / 78082 | 1419 | 1523 | 337 | 5 | ✅ | 10 s |
+| races-de-chiens | ouverte | 459 | 200 | 0 | 0 | 1 / 476 / 10906 | 4 | 139 | 316 | 0 | ✅ | 125 s |
+| dinosaures | ouverte | 1197 | 300 | 0 | 0 | 2 / 19 / 5217 | 522 | 634 | 41 | 0 | ✅ | 122 s |
+| lunes-systeme-solaire | ouverte | 288 | 60 | 0 | 0 | 2 / 12 / 10572 | 174 | 98 | 16 | 0 | ✅ | 7 s |
 | rois-de-france | fermee | 30 | 25 | 1 | 0 | 3028 / 15119 / 53079 | 0 | 0 | 9 | 21 | ✅ | 1 s |
 | rois-des-francs | fermee | 59 | 50 | 23 | 0 | 111 / 1587 / 31391 | 0 | 3 | 52 | 4 | ✅ | 1 s |
 | presidents-republique-francaise | fermee | 25 | 20 | 6 | 0 | 3627 / 11025 / 123520 | 0 | 0 | 12 | 13 | ✅ | 1 s |
 | empereurs-romains | fermee | 77 | 50 | 25 | 0 | 25 / 994 / 18739 | 0 | 12 | 61 | 4 | ✅ | 3 s |
 | papes | fermee | 269 | 150 | 0 | 0 | 48 / 249 / 40080 | 0 | 146 | 119 | 4 | ✅ | 3 s |
 | elements-chimiques | fermee | 118 | 100 | 0 | 0 | 190 / 1276 / 6053 | 0 | 10 | 108 | 0 | ✅ | 1 s |
-| planetes-et-planetes-naines | fermee | 13 | 10 | 0 | 0 | 427 / 7785 / 16442 | 0 | 0 | 12 | 1 | ✅ | 1 s |
+| planetes-et-planetes-naines | fermee | 13 | 10 | 0 | 0 | 427 / 7785 / 16442 | 0 | 0 | 12 | 1 | ✅ | 121 s |
 | constellations | fermee | 86 | 80 | 0 | 0 | 140 / 367 / 5587 | 0 | 25 | 61 | 0 | ✅ | 1 s |
-| pays-membres-onu | fermee | 193 | 150 | 0 | 0 | 3976 / 12957 / 165936 | 0 | 0 | 77 | 116 | ✅ | 3 s |
-| capitales | fermee | 198 | 150 | 0 | 0 | 143 / 2354 / 102967 | 0 | 2 | 187 | 9 | ✅ | 92 s |
-| departements-francais | fermee | 101 | 90 | 2 | 0 | 1519 / 7079 / 102967 | 0 | 0 | 90 | 11 | ✅ | 92 s |
-| prix-nobel-litterature | fermee | 122 | 100 | 0 | 0 | 39 / 942 / 32052 | 0 | 22 | 92 | 8 | ✅ | 129 s |
-| prix-nobel-physique | fermee | 231 | 150 | 0 | 0 | 12 / 77 / 59086 | 8 | 166 | 54 | 3 | ✅ | 129 s |
+| pays-membres-onu | fermee | 193 | 150 | 0 | 0 | 3976 / 12957 / 165936 | 0 | 0 | 77 | 116 | ✅ | 259 s |
+| capitales | fermee | 198 | 150 | 0 | 0 | 143 / 2354 / 102967 | 0 | 2 | 187 | 9 | ✅ | 139 s |
+| departements-francais | fermee | 101 | 90 | 2 | 0 | 1519 / 7079 / 102967 | 0 | 0 | 90 | 11 | ✅ | 19 s |
+| prix-nobel-litterature | fermee | 122 | 100 | 0 | 0 | 39 / 942 / 32052 | 0 | 22 | 92 | 8 | ✅ | 2 s |
+| prix-nobel-physique | fermee | 231 | 150 | 0 | 0 | 12 / 77 / 59086 | 8 | 166 | 54 | 3 | ✅ | 2 s |
 | vainqueurs-tour-de-france | fermee | 64 | 50 | 0 | 0 | 72 / 485 / 13053 | 0 | 20 | 43 | 1 | ✅ | 0 s |
-| signes-du-zodiaque | fermee | 12 | 12 | 1 | 0 | 3027 / 5528 / 9764 | 0 | 0 | 12 | 0 | ✅ | 1 s |
-| sauces | ouverte | 249 | 30 | 0 | 0 | 2 / 182 / 8826 | 17 | 131 | 101 | 0 | ✅ | 3 s |
-| fruits | ouverte | 677 | 120 | 3 | 2 | 1 / 104 / 33044 | 107 | 336 | 232 | 2 | ✅ | 7 s |
-| legumes | ouverte | 376 | 100 | 5 | 6 | 1 / 150 / 13782 | 73 | 150 | 152 | 1 | ✅ | 6 s |
-| champignons-comestibles | ouverte | 176 | 100 | 1 | 0 | 5 / 269 / 17344 | 8 | 80 | 86 | 2 | ✅ | 2 s |
-| varietes-de-pommes | ouverte | 246 | 150 | 2 | 2 | 2 / 23 / 1867 | 93 | 127 | 26 | 0 | ✅ | 2 s |
-| confiseries | ouverte | 288 | 120 | 127 | 0 | 1 / 119 / 5211 | 34 | 165 | 89 | 0 | ✅ | 12 s |
-| cocktails | ouverte | 125 | 100 | 0 | 0 | 4 / 131 / 5700 | 8 | 73 | 44 | 0 | ✅ | 2 s |
-| races-bovines | ouverte | 388 | 250 | 3 | 0 | 4 / 32 / 3829 | 101 | 241 | 46 | 0 | ✅ | 25 s |
-| races-de-chevaux | ouverte | 1423 | 200 | 5 | 2 | 1 / 20 / 2896 | 593 | 754 | 76 | 0 | ✅ | 63 s |
-| races-de-chats | ouverte | 93 | 50 | 0 | 0 | 18 / 473 / 13756 | 0 | 35 | 57 | 1 | ✅ | 0 s |
-| races-de-poules | ouverte | 186 | 100 | 6 | 0 | 5 / 53 / 1993 | 19 | 142 | 25 | 0 | ✅ | 34 s |
-| iles-francaises | ouverte | 1258 | 300 | 0 | 1 | 1 / 18 / 31553 | 596 | 545 | 113 | 4 | ✅ | 3 s |
-| lacs-de-france | ouverte | 972 | 200 | 0 | 2 | 1 / 23 / 5221 | 414 | 489 | 69 | 0 | ✅ | 100 s |
-| phares-de-france | ouverte | 268 | 100 | 0 | 0 | 6 / 51 / 2032 | 21 | 225 | 22 | 0 | ✅ | 282 s |
-| cathedrales-de-france | ouverte | 201 | 100 | 0 | 0 | 25 / 248 / 20113 | 0 | 109 | 91 | 1 | ✅ | 187 s |
-| abbayes-de-france | ouverte | 1111 | 200 | 0 | 1 | 1 / 43 / 7271 | 174 | 841 | 96 | 0 | ✅ | 53 s |
+| signes-du-zodiaque | fermee | 12 | 12 | 1 | 0 | 3027 / 5528 / 9764 | 0 | 0 | 12 | 0 | ✅ | 0 s |
+| sauces | ouverte | 249 | 30 | 0 | 0 | 2 / 178 / 8826 | 17 | 132 | 100 | 0 | ✅ | 22 s |
+| fruits | ouverte | 677 | 120 | 3 | 3 | 1 / 104 / 33044 | 107 | 336 | 232 | 2 | ✅ | 26 s |
+| legumes | ouverte | 376 | 100 | 5 | 6 | 1 / 150 / 13782 | 73 | 150 | 152 | 1 | ✅ | 4 s |
+| champignons-comestibles | ouverte | 176 | 100 | 1 | 0 | 5 / 269 / 17344 | 8 | 80 | 86 | 2 | ✅ | 1 s |
+| varietes-de-pommes | ouverte | 246 | 150 | 2 | 2 | 2 / 23 / 1867 | 93 | 127 | 26 | 0 | ✅ | 1 s |
+| confiseries | ouverte | 288 | 120 | 128 | 0 | 1 / 119 / 5211 | 34 | 165 | 89 | 0 | ✅ | 4 s |
+| cocktails | ouverte | 125 | 100 | 0 | 0 | 4 / 131 / 5700 | 8 | 73 | 44 | 0 | ✅ | 58 s |
+| races-bovines | ouverte | 388 | 250 | 3 | 0 | 4 / 32 / 3829 | 101 | 241 | 46 | 0 | ✅ | 5 s |
+| races-de-chevaux | ouverte | 1425 | 200 | 5 | 4 | 1 / 20 / 2896 | 593 | 756 | 76 | 0 | ✅ | 32 s |
+| races-de-chats | ouverte | 93 | 50 | 0 | 0 | 18 / 473 / 13756 | 0 | 35 | 57 | 1 | ✅ | 1 s |
+| races-de-poules | ouverte | 186 | 100 | 6 | 0 | 5 / 53 / 1993 | 19 | 142 | 25 | 0 | ✅ | 3 s |
+| iles-francaises | ouverte | 1259 | 300 | 0 | 2 | 1 / 18 / 31553 | 599 | 544 | 112 | 4 | ✅ | 339 s |
+| lacs-de-france | ouverte | 972 | 200 | 0 | 2 | 1 / 23 / 5221 | 414 | 489 | 69 | 0 | ✅ | 339 s |
+| phares-de-france | ouverte | 269 | 100 | 0 | 0 | 6 / 50 / 2032 | 22 | 225 | 22 | 0 | ✅ | 149 s |
+| cathedrales-de-france | ouverte | 201 | 100 | 0 | 0 | 25 / 248 / 20113 | 0 | 109 | 91 | 1 | ✅ | 149 s |
+| abbayes-de-france | ouverte | 1111 | 200 | 0 | 1 | 1 / 43 / 7271 | 174 | 841 | 96 | 0 | ✅ | 36 s |
 | chateaux-de-la-loire | ouverte | 87 | 60 | 0 | 0 | 20 / 265 / 8764 | 0 | 45 | 42 | 0 | ✅ | 1 s |
-| chateaux-de-france | ouverte | 7425 | 1000 | 0 | 1 | 1 / 35 / 10794 | 1421 | 5596 | 408 | 0 | ✅ | 51 s |
-| grottes-de-france | ouverte | 456 | 150 | 0 | 2 | 1 / 32 / 12526 | 117 | 309 | 29 | 1 | ✅ | 4 s |
-| volcans | ouverte | 1308 | 500 | 0 | 6 | 1 / 12 / 13486 | 771 | 460 | 75 | 2 | ✅ | 9 s |
-| deserts | ouverte | 131 | 80 | 0 | 0 | 5 / 60 / 5891 | 20 | 83 | 28 | 0 | ✅ | 1 s |
-| iles-grecques | ouverte | 276 | 150 | 0 | 1 | 1 / 13 / 6756 | 160 | 75 | 41 | 0 | ✅ | 2 s |
-| aeroports-de-france | ouverte | 184 | 100 | 0 | 0 | 3 / 123 / 6528 | 23 | 112 | 49 | 0 | ✅ | 2 s |
-| ponts-de-france | ouverte | 1553 | 300 | 0 | 1 | 1 / 26 / 9276 | 514 | 955 | 84 | 0 | ✅ | 24 s |
-| plus-beaux-villages-de-france | ouverte | 222 | 120 | 2 | 0 | 5 / 501 / 22385 | 6 | 49 | 166 | 1 | ✅ | 22 s |
-| stations-thermales-france | ouverte | 172 | 60 | 1 | 2 | 1 / 237 / 10922 | 22 | 68 | 82 | 0 | ✅ | 10 s |
-| autoroutes-de-france | ouverte | 178 | 60 | 0 | 0 | 1 / 118 / 13536 | 17 | 106 | 54 | 1 | ✅ | 2 s |
-| musees-de-france | ouverte | 2091 | 300 | 0 | 3 | 1 / 43 / 10794 | 450 | 1436 | 205 | 0 | ✅ | 12 s |
-| rues-de-paris | ouverte | 5091 | 1000 | 0 | 3 | 1 / 36 / 11141 | 1175 | 3605 | 310 | 1 | ✅ | 144 s |
-| monuments-historiques-paris | ouverte | 927 | 300 | 0 | 0 | 1 / 201 / 29263 | 47 | 488 | 388 | 4 | ✅ | 128 s |
-| etats-disparus | ouverte | 2476 | 300 | 2 | 5 | 1 / 103 / 23496 | 409 | 1306 | 746 | 15 | ✅ | 133 s |
-| monnaies | ouverte | 426 | 200 | 0 | 1 | 1 / 76 / 13825 | 68 | 267 | 90 | 1 | ✅ | 1 s |
-| langues | ouverte | 4061 | 1000 | 0 | 1 | 1 / 13 / 25101 | 2396 | 1385 | 278 | 2 | ✅ | 164 s |
-| communes-corse | ouverte (locale) | 360 | 200 | 0 | 0 | 18 / 86 / 4602 | 0 | 315 | 45 | 0 | ✅ | 128 s |
-| communes-outre-mer | ouverte (locale) | 129 | 80 | 0 | 0 | 96 / 370 / 11780 | 0 | 40 | 88 | 1 | ✅ | 3 s |
-| rues-de-lyon | ouverte (locale) | 404 | 150 | 0 | 0 | 3 / 28 / 679 | 110 | 289 | 5 | 0 | ✅ | 4 s |
+| chateaux-de-france | ouverte | 7426 | 1000 | 0 | 3 | 1 / 35 / 10794 | 1421 | 5597 | 408 | 0 | ✅ | 47 s |
+| grottes-de-france | ouverte | 457 | 150 | 0 | 2 | 1 / 32 / 12526 | 117 | 310 | 29 | 1 | ✅ | 5 s |
+| volcans | ouverte | 1316 | 500 | 0 | 6 | 1 / 12 / 13486 | 774 | 464 | 76 | 2 | ✅ | 8 s |
+| deserts | ouverte | 131 | 80 | 0 | 0 | 5 / 60 / 5891 | 20 | 83 | 28 | 0 | ✅ | 2 s |
+| iles-grecques | ouverte | 276 | 150 | 0 | 1 | 1 / 13 / 6756 | 160 | 75 | 41 | 0 | ✅ | 3 s |
+| aeroports-de-france | ouverte | 184 | 100 | 0 | 0 | 3 / 123 / 6528 | 23 | 112 | 49 | 0 | ✅ | 4 s |
+| ponts-de-france | ouverte | 1554 | 300 | 0 | 1 | 1 / 26 / 9276 | 515 | 955 | 84 | 0 | ✅ | 17 s |
+| plus-beaux-villages-de-france | ouverte | 222 | 120 | 2 | 0 | 5 / 501 / 22385 | 6 | 49 | 166 | 1 | ✅ | 11 s |
+| stations-thermales-france | ouverte | 172 | 60 | 1 | 2 | 1 / 237 / 10922 | 22 | 68 | 82 | 0 | ✅ | 19 s |
+| autoroutes-de-france | ouverte | 178 | 60 | 0 | 0 | 1 / 118 / 13536 | 17 | 106 | 54 | 1 | ✅ | 22 s |
+| musees-de-france | ouverte | 2093 | 300 | 0 | 4 | 1 / 43 / 10794 | 452 | 1436 | 205 | 0 | ✅ | 5 s |
+| rues-de-paris | ouverte | 5092 | 1000 | 0 | 3 | 1 / 36 / 11141 | 1175 | 3606 | 310 | 1 | ✅ | 12 s |
+| monuments-historiques-paris | ouverte | 927 | 300 | 0 | 0 | 1 / 201 / 29263 | 47 | 488 | 388 | 4 | ✅ | 202 s |
+| etats-disparus | ouverte | 2477 | 300 | 2 | 5 | 1 / 103 / 23496 | 410 | 1306 | 746 | 15 | ✅ | 49 s |
+| monnaies | ouverte | 426 | 200 | 0 | 1 | 1 / 76 / 13825 | 68 | 267 | 90 | 1 | ✅ | 2187 s |
+| langues | ouverte | 4062 | 1000 | 0 | 2 | 1 / 13 / 25101 | 2397 | 1385 | 278 | 2 | ✅ | 2122 s |
+| communes-corse | ouverte (locale) | 360 | 200 | 0 | 0 | 18 / 86 / 4602 | 0 | 315 | 45 | 0 | ✅ | 1920 s |
+| communes-outre-mer | ouverte (locale) | 129 | 80 | 0 | 0 | 96 / 370 / 11780 | 0 | 40 | 88 | 1 | ✅ | 2 s |
+| rues-de-lyon | ouverte (locale) | 404 | 150 | 0 | 0 | 3 / 28 / 679 | 110 | 289 | 5 | 0 | ✅ | 3 s |
 | pharaons | ouverte | 397 | 100 | 0 | 0 | 2 / 57 / 42439 | 84 | 232 | 79 | 2 | ✅ | 3 s |
-| marechaux-de-france | ouverte | 344 | 150 | 0 | 0 | 9 / 140 / 138000 | 5 | 237 | 95 | 7 | ✅ | 9 s |
-| chefs-du-gouvernement-francais | fermee | 36 | 25 | 0 | 0 | 4068 / 15226 / 303047 | 0 | 0 | 12 | 24 | ✅ | 1 s |
-| deputes-de-la-convention | ouverte | 805 | 300 | 2 | 0 | 1 / 16 / 44984 | 424 | 330 | 49 | 2 | ✅ | 7 s |
-| batailles-napoleoniennes | ouverte | 466 | 150 | 41 | 0 | 1 / 78 / 12231 | 37 | 366 | 62 | 1 | ✅ | 21 s |
-| batailles-seconde-guerre-mondiale | ouverte | 957 | 300 | 1 | 0 | 4 / 57 / 59378 | 162 | 628 | 166 | 1 | ✅ | 19 s |
+| marechaux-de-france | ouverte | 344 | 150 | 0 | 0 | 9 / 140 / 138000 | 5 | 237 | 95 | 7 | ✅ | 8 s |
+| chefs-du-gouvernement-francais | fermee | 36 | 25 | 0 | 0 | 4068 / 15226 / 303047 | 0 | 0 | 12 | 24 | ✅ | 3 s |
+| deputes-de-la-convention | ouverte | 802 | 300 | 2 | 1 | 1 / 16 / 44984 | 420 | 331 | 49 | 2 | ✅ | 7 s |
+| batailles-napoleoniennes | ouverte | 466 | 150 | 41 | 0 | 1 / 78 / 12231 | 37 | 366 | 62 | 1 | ✅ | 45 s |
+| batailles-seconde-guerre-mondiale | ouverte | 957 | 300 | 1 | 0 | 4 / 57 / 59378 | 162 | 628 | 166 | 1 | ✅ | 43 s |
 | reines-de-france | ouverte | 75 | 40 | 1 | 0 | 31 / 874 / 31069 | 0 | 18 | 53 | 4 | ✅ | 4 s |
-| explorateurs | ouverte | 3849 | 500 | 0 | 7 | 1 / 17 / 42190 | 1921 | 1645 | 274 | 9 | ✅ | 53 s |
-| philosophes-grece-antique | ouverte | 291 | 150 | 0 | 0 | 2 / 30 / 16393 | 99 | 142 | 47 | 3 | ✅ | 2 s |
-| astronautes | ouverte | 749 | 300 | 0 | 0 | 1 / 19 / 40522 | 329 | 355 | 63 | 2 | ✅ | 25 s |
-| films-francais-annees-1970 | ouverte | 1589 | 500 | 2 | 0 | 1 / 108 / 40940 | 118 | 1017 | 446 | 8 | ✅ | 30 s |
-| films-francais-annees-1980 | ouverte | 1612 | 500 | 1 | 1 | 2 / 117 / 40435 | 132 | 1020 | 454 | 6 | ✅ | 20 s |
-| films-francais-annees-2000 | ouverte | 2751 | 500 | 2 | 6 | 1 / 80 / 20257 | 492 | 1573 | 678 | 8 | ✅ | 24 s |
-| films-americains-annees-1970 | ouverte | 1501 | 500 | 5 | 1 | 1 / 67 / 37054 | 208 | 995 | 296 | 2 | ✅ | 9 s |
-| films-americains-annees-1990 | ouverte | 2909 | 500 | 3 | 1 | 1 / 94 / 69849 | 354 | 1681 | 865 | 9 | ✅ | 110 s |
-| films-d-animation | ouverte | 4305 | 500 | 2 | 14 | 1 / 19 / 29101 | 2008 | 1676 | 614 | 7 | ✅ | 127 s |
-| films-louis-de-funes | ouverte | 150 | 80 | 0 | 1 | 7 / 177 / 58758 | 4 | 88 | 55 | 3 | ✅ | 92 s |
-| films-bourvil | ouverte | 65 | 40 | 0 | 0 | 7 / 373 / 58758 | 3 | 22 | 39 | 1 | ✅ | 1 s |
-| films-jean-gabin | ouverte | 104 | 60 | 0 | 0 | 7 / 1186 / 93254 | 3 | 16 | 78 | 7 | ✅ | 1 s |
-| films-belmondo | ouverte | 90 | 50 | 0 | 0 | 5 / 869 / 93254 | 3 | 21 | 65 | 1 | ✅ | 1 s |
+| explorateurs | ouverte | 3853 | 500 | 0 | 9 | 1 / 17 / 42190 | 1923 | 1647 | 274 | 9 | ✅ | 9 s |
+| philosophes-grece-antique | ouverte | 291 | 150 | 0 | 0 | 2 / 30 / 16393 | 99 | 142 | 47 | 3 | ✅ | 3 s |
+| astronautes | ouverte | 749 | 300 | 0 | 0 | 1 / 19 / 40522 | 329 | 355 | 63 | 2 | ✅ | 125 s |
+| films-francais-annees-1970 | ouverte | 1587 | 500 | 2 | 2 | 1 / 108 / 40940 | 118 | 1015 | 446 | 8 | ✅ | 126 s |
+| films-francais-annees-1980 | ouverte | 1612 | 500 | 1 | 1 | 2 / 117 / 40435 | 132 | 1020 | 454 | 6 | ✅ | 130 s |
+| films-francais-annees-2000 | ouverte | 2751 | 500 | 2 | 6 | 1 / 80 / 20257 | 492 | 1573 | 678 | 8 | ✅ | 134 s |
+| films-americains-annees-1970 | ouverte | 1501 | 500 | 5 | 1 | 1 / 67 / 37054 | 208 | 995 | 296 | 2 | ✅ | 11 s |
+| films-americains-annees-1990 | ouverte | 2908 | 500 | 3 | 3 | 1 / 94 / 69849 | 354 | 1681 | 864 | 9 | ✅ | 44 s |
+| films-d-animation | ouverte | 4275 | 500 | 2 | 47 | 1 / 20 / 29101 | 1983 | 1673 | 612 | 7 | ✅ | 45 s |
+| films-louis-de-funes | ouverte | 150 | 80 | 0 | 1 | 7 / 177 / 58758 | 4 | 88 | 55 | 3 | ✅ | 14 s |
+| films-bourvil | ouverte | 65 | 40 | 0 | 0 | 7 / 373 / 58758 | 3 | 22 | 39 | 1 | ✅ | 102 s |
+| films-jean-gabin | ouverte | 104 | 60 | 0 | 0 | 7 / 1186 / 93254 | 3 | 16 | 78 | 7 | ✅ | 99 s |
+| films-belmondo | ouverte | 90 | 50 | 0 | 0 | 5 / 869 / 93254 | 3 | 21 | 65 | 1 | ✅ | 17 s |
 | films-alain-delon | ouverte | 94 | 50 | 0 | 0 | 6 / 627 / 7776 | 2 | 16 | 76 | 0 | ✅ | 1 s |
 | films-catherine-deneuve | ouverte | 141 | 60 | 0 | 0 | 5 / 341 / 39243 | 4 | 54 | 81 | 2 | ✅ | 1 s |
 | films-hitchcock | ouverte | 58 | 40 | 0 | 0 | 24 / 404 / 59410 | 0 | 24 | 33 | 1 | ✅ | 1 s |
 | films-spielberg | ouverte | 37 | 25 | 0 | 0 | 69 / 2493 / 12064 | 0 | 1 | 35 | 1 | ✅ | 1 s |
 | films-truffaut | ouverte | 22 | 20 | 0 | 0 | 195 / 846 / 3149 | 0 | 1 | 21 | 0 | ✅ | 1 s |
 | films-godard | ouverte | 72 | 40 | 0 | 0 | 9 / 174 / 3859 | 2 | 44 | 26 | 0 | ✅ | 1 s |
-| films-woody-allen | ouverte | 51 | 40 | 0 | 0 | 91 / 290 / 2148 | 0 | 23 | 28 | 0 | ✅ | 1 s |
-| series-americaines | ouverte | 5348 | 500 | 0 | 10 | 1 / 126 / 144236 | 531 | 2930 | 1812 | 75 | ✅ | 37 s |
-| series-d-animation | ouverte | 2486 | 300 | 2 | 5 | 1 / 91 / 12816 | 187 | 1704 | 592 | 3 | ✅ | 27 s |
-| emissions-tv-francaises | ouverte | 731 | 300 | 0 | 0 | 1 / 167 / 69531 | 50 | 403 | 271 | 7 | ✅ | 6 s |
-| jeux-televises-francais | ouverte | 197 | 100 | 0 | 0 | 15 / 133 / 69531 | 1 | 124 | 68 | 4 | ✅ | 3 s |
-| chaines-tv-francaises | ouverte | 224 | 100 | 0 | 1 | 1 / 192 / 49014 | 16 | 122 | 81 | 5 | ✅ | 40 s |
-| radios-francaises | ouverte | 384 | 150 | 0 | 1 | 2 / 46 / 20070 | 74 | 263 | 45 | 2 | ✅ | 38 s |
-| journaux-et-magazines-francais | ouverte | 758 | 300 | 0 | 0 | 1 / 50 / 19400 | 166 | 420 | 168 | 4 | ✅ | 39 s |
-| compositeurs-baroques | ouverte | 1278 | 200 | 2 | 3 | 1 / 15 / 12092 | 696 | 531 | 50 | 1 | ✅ | 18 s |
-| compositeurs-romantiques | ouverte | 2389 | 200 | 5 | 5 | 1 / 13 / 33813 | 1357 | 886 | 143 | 3 | ✅ | 115 s |
-| fables-de-la-fontaine | ouverte | 264 | 100 | 1 | 0 | 1 / 78 / 7346 | 5 | 224 | 35 | 0 | ✅ | 2 s |
-| nouvelles-de-maupassant | ouverte | 330 | 100 | 0 | 0 | 2 / 41 / 7501 | 65 | 229 | 36 | 0 | ✅ | 3 s |
-| romans-de-simenon | ouverte | 217 | 100 | 0 | 0 | 6 / 54 / 1835 | 24 | 183 | 10 | 0 | ✅ | 2 s |
-| romans-agatha-christie | ouverte | 276 | 40 | 0 | 0 | 2 / 34 / 5685 | 80 | 158 | 38 | 0 | ✅ | 2 s |
-| romans-stephen-king | ouverte | 231 | 40 | 0 | 0 | 4 / 68 / 8343 | 30 | 144 | 57 | 0 | ✅ | 2 s |
-| contes-de-grimm | ouverte | 57 | 40 | 0 | 0 | 22 / 108 / 5991 | 0 | 43 | 14 | 0 | ✅ | 1 s |
-| albums-lucky-luke | ouverte | 85 | 50 | 0 | 0 | 56 / 138 / 569 | 0 | 77 | 8 | 0 | ✅ | 1 s |
-| series-de-bande-dessinee | ouverte | 7229 | 500 | 2 | 166 | 1 / 28 / 22965 | 2551 | 3885 | 783 | 10 | ✅ | 105 s |
-| mangas | ouverte | 2210 | 500 | 1 | 9 | 1 / 51 / 22965 | 463 | 1331 | 410 | 6 | ✅ | 50 s |
-| animes | ouverte | 1294 | 300 | 2 | 2 | 1 / 78 / 22965 | 159 | 881 | 252 | 2 | ✅ | 135 s |
+| films-woody-allen | ouverte | 51 | 40 | 0 | 0 | 91 / 290 / 2148 | 0 | 23 | 28 | 0 | ✅ | 2 s |
+| series-americaines | ouverte | 5346 | 500 | 0 | 14 | 1 / 126 / 144236 | 531 | 2930 | 1811 | 74 | ✅ | 39 s |
+| series-d-animation | ouverte | 2487 | 300 | 2 | 6 | 1 / 91 / 12816 | 188 | 1704 | 592 | 3 | ✅ | 17 s |
+| emissions-tv-francaises | ouverte | 731 | 300 | 0 | 0 | 1 / 167 / 69531 | 50 | 403 | 271 | 7 | ✅ | 7 s |
+| jeux-televises-francais | ouverte | 197 | 100 | 0 | 0 | 15 / 133 / 69531 | 1 | 124 | 68 | 4 | ✅ | 4 s |
+| chaines-tv-francaises | ouverte | 224 | 100 | 0 | 1 | 1 / 192 / 49014 | 16 | 122 | 81 | 5 | ✅ | 2 s |
+| radios-francaises | ouverte | 385 | 150 | 0 | 1 | 2 / 46 / 20070 | 75 | 263 | 45 | 2 | ✅ | 3 s |
+| journaux-et-magazines-francais | ouverte | 758 | 300 | 0 | 0 | 1 / 50 / 19400 | 166 | 420 | 168 | 4 | ✅ | 63 s |
+| compositeurs-baroques | ouverte | 1278 | 200 | 2 | 4 | 1 / 15 / 12092 | 696 | 531 | 50 | 1 | ✅ | 24 s |
+| compositeurs-romantiques | ouverte | 2389 | 200 | 5 | 7 | 1 / 13 / 33813 | 1357 | 886 | 143 | 3 | ✅ | 46 s |
+| fables-de-la-fontaine | ouverte | 264 | 100 | 1 | 0 | 1 / 78 / 7346 | 5 | 224 | 35 | 0 | ✅ | 1 s |
+| nouvelles-de-maupassant | ouverte | 330 | 100 | 0 | 0 | 2 / 41 / 7501 | 65 | 229 | 36 | 0 | ✅ | 166 s |
+| romans-de-simenon | ouverte | 217 | 100 | 0 | 0 | 6 / 54 / 1835 | 24 | 183 | 10 | 0 | ✅ | 191 s |
+| romans-agatha-christie | ouverte | 276 | 40 | 0 | 0 | 2 / 34 / 5685 | 80 | 158 | 38 | 0 | ✅ | 64 s |
+| romans-stephen-king | ouverte | 231 | 40 | 0 | 0 | 4 / 68 / 8343 | 30 | 144 | 57 | 0 | ✅ | 292 s |
+| contes-de-grimm | ouverte | 57 | 40 | 0 | 0 | 22 / 108 / 5991 | 0 | 43 | 14 | 0 | ✅ | 0 s |
+| albums-lucky-luke | ouverte | 85 | 50 | 0 | 0 | 56 / 138 / 569 | 0 | 77 | 8 | 0 | ✅ | 0 s |
+| series-de-bande-dessinee | ouverte | 7230 | 500 | 2 | 166 | 1 / 28 / 22965 | 2552 | 3885 | 783 | 10 | ✅ | 186 s |
+| mangas | ouverte | 2210 | 500 | 1 | 9 | 1 / 51 / 22965 | 464 | 1330 | 410 | 6 | ✅ | 5 s |
+| animes | ouverte | 1292 | 300 | 2 | 3 | 1 / 78 / 22965 | 159 | 879 | 252 | 2 | ✅ | 9 s |
 | chansons-edith-piaf | ouverte | 22 | 20 | 1 | 0 | 17 / 224 / 2354 | 0 | 12 | 10 | 0 | ✅ | 0 s |
-| albums-johnny-hallyday | ouverte | 124 | 60 | 0 | 0 | 7 / 118 / 8957 | 5 | 98 | 21 | 0 | ✅ | 82 s |
-| groupes-de-musique-francais | ouverte | 1304 | 300 | 0 | 4 | 1 / 113 / 57121 | 159 | 706 | 427 | 12 | ✅ | 82 s |
-| rappeurs-francais | ouverte | 373 | 300 | 0 | 0 | 13 / 890 / 80313 | 2 | 79 | 263 | 29 | ✅ | 3 s |
-| humoristes-francais | ouverte | 409 | 300 | 0 | 0 | 1 / 2744 / 117971 | 15 | 69 | 239 | 86 | ✅ | 3 s |
-| genres-musicaux | ouverte | 2255 | 300 | 0 | 2 | 1 / 56 / 6100 | 471 | 1391 | 393 | 0 | ✅ | 13 s |
+| albums-johnny-hallyday | ouverte | 124 | 60 | 0 | 0 | 7 / 118 / 8957 | 5 | 98 | 21 | 0 | ✅ | 116 s |
+| groupes-de-musique-francais | ouverte | 1305 | 300 | 0 | 5 | 1 / 113 / 57121 | 159 | 707 | 427 | 12 | ✅ | 111 s |
+| rappeurs-francais | ouverte | 372 | 300 | 0 | 0 | 13 / 887 / 80313 | 2 | 79 | 263 | 28 | ✅ | 4 s |
+| humoristes-francais | ouverte | 410 | 300 | 0 | 0 | 1 / 2744 / 117971 | 15 | 69 | 240 | 86 | ✅ | 4 s |
+| genres-musicaux | ouverte | 2254 | 300 | 0 | 2 | 1 / 56 / 6100 | 471 | 1390 | 393 | 0 | ✅ | 12 s |
 | danses | ouverte | 639 | 200 | 0 | 0 | 1 / 50 / 3969 | 139 | 406 | 94 | 0 | ✅ | 5 s |
-| festivals-en-france | ouverte | 852 | 300 | 0 | 1 | 1 / 23 / 4008 | 340 | 459 | 53 | 0 | ✅ | 6 s |
-| tableaux-du-louvre | ouverte | 800 | 200 | 0 | 0 | 1 / 46 / 26181 | 110 | 598 | 89 | 3 | ✅ | 6 s |
-| tableaux-d-orsay | ouverte | 483 | 100 | 0 | 5 | 7 / 54 / 14740 | 42 | 372 | 68 | 1 | ✅ | 3 s |
-| tableaux-de-monet | ouverte | 132 | 100 | 0 | 1 | 9 / 69 / 2050 | 8 | 101 | 23 | 0 | ✅ | 2 s |
-| tableaux-de-van-gogh | ouverte | 125 | 100 | 0 | 0 | 7 / 64 / 16592 | 4 | 98 | 21 | 2 | ✅ | 1 s |
-| mouvements-artistiques | ouverte | 484 | 100 | 1 | 1 | 2 / 109 / 11177 | 70 | 271 | 142 | 1 | ✅ | 21 s |
-| personnages-marvel | ouverte | 888 | 300 | 3 | 0 | 1 / 120 / 20671 | 92 | 512 | 283 | 1 | ✅ | 29 s |
-| personnages-disney | ouverte | 301 | 150 | 3 | 2 | 1 / 113 / 10416 | 52 | 152 | 97 | 0 | ✅ | 23 s |
-| personnages-star-wars | ouverte | 72 | 50 | 0 | 0 | 89 / 588 / 6584 | 0 | 17 | 55 | 0 | ✅ | 2 s |
-| personnages-de-tintin | ouverte | 34 | 25 | 1 | 1 | 1 / 208 / 2256 | 7 | 14 | 13 | 0 | ✅ | 1 s |
-| divinites-egyptiennes | ouverte | 252 | 150 | 5 | 0 | 2 / 54 / 15718 | 52 | 150 | 49 | 1 | ✅ | 3 s |
-| mythologie-nordique | ouverte | 305 | 80 | 46 | 1 | 1 / 76 / 11116 | 32 | 205 | 67 | 1 | ✅ | 12 s |
-| jeux-video-1992 | ouverte | 476 | 200 | 0 | 4 | 1 / 13 / 897 | 285 | 177 | 14 | 0 | ✅ | 3 s |
-| jeux-video-2001 | ouverte | 552 | 200 | 0 | 7 | 1 / 16 / 30268 | 279 | 245 | 27 | 1 | ✅ | 4 s |
-| jeux-video-2007 | ouverte | 609 | 200 | 0 | 8 | 1 / 21 / 3644 | 273 | 301 | 35 | 0 | ✅ | 5 s |
-| jeux-video-mario | ouverte | 159 | 80 | 8 | 0 | 4 / 106 / 3783 | 5 | 108 | 46 | 0 | ✅ | 5 s |
-| jeux-zelda | ouverte | 38 | 25 | 0 | 0 | 2 / 2135 / 42329 | 3 | 7 | 26 | 2 | ✅ | 1 s |
-| consoles-de-jeux | ouverte | 275 | 80 | 3 | 1 | 2 / 104 / 31369 | 26 | 152 | 93 | 4 | ✅ | 51 s |
-| jeux-de-cartes | ouverte | 232 | 100 | 0 | 1 | 2 / 115 / 16340 | 29 | 127 | 75 | 1 | ✅ | 44 s |
-| ouvertures-aux-echecs | ouverte | 216 | 80 | 9 | 0 | 3 / 61 / 2001 | 23 | 163 | 30 | 0 | ✅ | 45 s |
-| sports | ouverte | 425 | 300 | 0 | 1 | 1 / 214 / 13642 | 25 | 210 | 189 | 1 | ✅ | 1 s |
-| internationaux-francais-football | ouverte | 1119 | 500 | 0 | 0 | 1 / 105 / 141128 | 173 | 516 | 369 | 61 | ✅ | 5 s |
-| champions-olympiques-francais | ouverte | 507 | 300 | 0 | 1 | 4 / 91 / 552447 | 88 | 255 | 157 | 7 | ✅ | 2 s |
-| clubs-de-football-francais | ouverte | 763 | 300 | 0 | 5 | 2 / 116 / 46906 | 84 | 448 | 224 | 7 | ✅ | 107 s |
-| stades-de-france | ouverte | 379 | 200 | 0 | 0 | 1 / 81 / 21933 | 69 | 217 | 92 | 1 | ✅ | 108 s |
-| pilotes-de-formule-1 | ouverte | 877 | 300 | 0 | 0 | 1 / 44 / 96645 | 254 | 436 | 172 | 15 | ✅ | 21 s |
-| vainqueurs-tour-d-italie | ouverte | 72 | 50 | 0 | 0 | 16 / 175 / 13053 | 1 | 43 | 27 | 1 | ✅ | 1 s |
+| festivals-en-france | ouverte | 856 | 300 | 0 | 1 | 1 / 23 / 4008 | 343 | 460 | 53 | 0 | ✅ | 6 s |
+| tableaux-du-louvre | ouverte | 800 | 200 | 0 | 0 | 1 / 46 / 26181 | 110 | 598 | 89 | 3 | ✅ | 5 s |
+| tableaux-d-orsay | ouverte | 481 | 100 | 0 | 10 | 7 / 53 / 14740 | 42 | 370 | 68 | 1 | ✅ | 3 s |
+| tableaux-de-monet | ouverte | 132 | 100 | 0 | 0 | 9 / 69 / 2050 | 8 | 101 | 23 | 0 | ✅ | 122 s |
+| tableaux-de-van-gogh | ouverte | 125 | 100 | 0 | 0 | 7 / 64 / 16592 | 4 | 98 | 21 | 2 | ✅ | 160 s |
+| mouvements-artistiques | ouverte | 484 | 100 | 1 | 1 | 2 / 109 / 11177 | 70 | 271 | 142 | 1 | ✅ | 17 s |
+| personnages-marvel | ouverte | 888 | 300 | 3 | 0 | 1 / 120 / 20671 | 92 | 512 | 283 | 1 | ✅ | 19 s |
+| personnages-disney | ouverte | 301 | 150 | 3 | 2 | 1 / 113 / 10416 | 52 | 152 | 97 | 0 | ✅ | 2 s |
+| personnages-star-wars | ouverte | 72 | 50 | 0 | 0 | 89 / 588 / 6584 | 0 | 17 | 55 | 0 | ✅ | 1 s |
+| personnages-de-tintin | ouverte | 34 | 25 | 1 | 1 | 1 / 208 / 2256 | 7 | 14 | 13 | 0 | ✅ | 0 s |
+| divinites-egyptiennes | ouverte | 252 | 150 | 5 | 0 | 2 / 54 / 15718 | 52 | 150 | 49 | 1 | ✅ | 1 s |
+| mythologie-nordique | ouverte | 305 | 80 | 46 | 2 | 1 / 76 / 11116 | 32 | 205 | 67 | 1 | ✅ | 4 s |
+| jeux-video-1992 | ouverte | 476 | 200 | 0 | 4 | 1 / 13 / 897 | 285 | 177 | 14 | 0 | ✅ | 1 s |
+| jeux-video-2001 | ouverte | 552 | 200 | 0 | 7 | 1 / 16 / 30268 | 279 | 245 | 27 | 1 | ✅ | 1 s |
+| jeux-video-2007 | ouverte | 609 | 200 | 0 | 8 | 1 / 21 / 3644 | 273 | 301 | 35 | 0 | ✅ | 2 s |
+| jeux-video-mario | ouverte | 159 | 80 | 8 | 0 | 4 / 106 / 3783 | 5 | 108 | 46 | 0 | ✅ | 2 s |
+| jeux-zelda | ouverte | 38 | 25 | 0 | 0 | 2 / 2135 / 42329 | 3 | 7 | 26 | 2 | ✅ | 0 s |
+| consoles-de-jeux | ouverte | 275 | 80 | 3 | 1 | 2 / 104 / 31369 | 26 | 152 | 93 | 4 | ✅ | 5 s |
+| jeux-de-cartes | ouverte | 232 | 100 | 0 | 1 | 2 / 115 / 16340 | 29 | 127 | 75 | 1 | ✅ | 210 s |
+| ouvertures-aux-echecs | ouverte | 216 | 80 | 9 | 0 | 3 / 61 / 2001 | 23 | 163 | 30 | 0 | ✅ | 2 s |
+| sports | ouverte | 425 | 300 | 0 | 1 | 1 / 214 / 13642 | 25 | 210 | 189 | 1 | ✅ | 122 s |
+| internationaux-francais-football | ouverte | 1120 | 500 | 0 | 0 | 1 / 106 / 141128 | 173 | 516 | 370 | 61 | ✅ | 6 s |
+| champions-olympiques-francais | ouverte | 507 | 300 | 0 | 1 | 4 / 91 / 552447 | 88 | 255 | 157 | 7 | ✅ | 3 s |
+| clubs-de-football-francais | ouverte | 763 | 300 | 0 | 0 | 2 / 116 / 46906 | 84 | 448 | 224 | 7 | ✅ | 124 s |
+| stades-de-france | ouverte | 379 | 200 | 0 | 0 | 1 / 81 / 21933 | 69 | 217 | 92 | 1 | ✅ | 79 s |
+| pilotes-de-formule-1 | ouverte | 877 | 300 | 0 | 0 | 1 / 44 / 96645 | 254 | 436 | 172 | 15 | ✅ | 82 s |
+| vainqueurs-tour-d-italie | ouverte | 72 | 50 | 0 | 0 | 16 / 175 / 13053 | 1 | 43 | 27 | 1 | ✅ | 0 s |
 | vainqueurs-d-etape-tour-de-france | ouverte | 866 | 300 | 0 | 0 | 5 / 66 / 13053 | 81 | 654 | 130 | 1 | ✅ | 6 s |
-| mammiferes | ouverte | 3073 | 500 | 90 | 263 | 1 / 9 / 61122 | 1936 | 802 | 329 | 6 | ✅ | 68 s |
-| poissons | ouverte | 1456 | 300 | 123 | 414 | 1 / 5 / 6646 | 1020 | 338 | 98 | 0 | ✅ | 62 s |
-| insectes | ouverte | 1850 | 150 | 73 | 249 | 1 / 6 / 8336 | 1327 | 444 | 79 | 0 | ✅ | 62 s |
+| mammiferes | ouverte | 3073 | 500 | 90 | 263 | 1 / 9 / 61122 | 1936 | 802 | 329 | 6 | ✅ | 58 s |
+| poissons | ouverte | 1456 | 300 | 123 | 414 | 1 / 5 / 6646 | 1020 | 338 | 98 | 0 | ✅ | 54 s |
+| insectes | ouverte | 1850 | 150 | 73 | 249 | 1 / 6 / 8336 | 1327 | 444 | 79 | 0 | ✅ | 50 s |
 | arbres | ouverte | 144 | 120 | 0 | 11 | 1 / 43 / 4929 | 56 | 42 | 46 | 0 | ✅ | 3 s |
-| sondes-spatiales | ouverte | 213 | 80 | 0 | 0 | 3 / 35 / 30350 | 54 | 132 | 26 | 1 | ✅ | 731 s |
-| unites-de-mesure | ouverte | 832 | 200 | 0 | 17 | 1 / 46 / 14073 | 259 | 379 | 193 | 1 | ✅ | 735 s |
-| theoremes | ouverte | 1264 | 300 | 0 | 1 | 1 / 43 / 201566 | 266 | 818 | 178 | 2 | ✅ | 737 s |
+| sondes-spatiales | ouverte | 213 | 80 | 0 | 0 | 3 / 35 / 30350 | 54 | 132 | 26 | 1 | ✅ | 2101 s |
+| unites-de-mesure | ouverte | 832 | 200 | 0 | 18 | 1 / 46 / 14073 | 259 | 381 | 191 | 1 | ✅ | 2104 s |
+| theoremes | ouverte | 1264 | 300 | 0 | 3 | 1 / 43 / 201566 | 266 | 818 | 178 | 2 | ✅ | 10 s |
 | figures-de-style | ouverte | 176 | 100 | 1 | 0 | 4 / 272 / 6657 | 5 | 84 | 87 | 0 | ✅ | 1 s |
-| locutions-latines | ouverte | 393 | 150 | 2 | 1 | 1 / 142 / 12242 | 36 | 227 | 129 | 1 | ✅ | 3 s |
+| locutions-latines | ouverte | 392 | 150 | 2 | 1 | 1 / 142 / 12242 | 36 | 226 | 129 | 1 | ✅ | 1 s |
 | biais-cognitifs | ouverte | 132 | 50 | 0 | 0 | 11 / 120 / 10664 | 4 | 97 | 31 | 0 | ✅ | 1 s |
 | paradoxes | ouverte | 172 | 50 | 1 | 1 | 1 / 111 / 9444 | 22 | 97 | 53 | 0 | ✅ | 3 s |
-| algorithmes | ouverte | 829 | 200 | 0 | 1 | 2 / 50 / 6017 | 188 | 509 | 132 | 0 | ✅ | 452 s |
-| systemes-d-exploitation | ouverte | 663 | 100 | 0 | 0 | 1 / 46 / 10018 | 161 | 400 | 102 | 0 | ✅ | 451 s |
-| distributions-linux | ouverte | 232 | 100 | 0 | 0 | 2 / 40 / 2759 | 60 | 133 | 39 | 0 | ✅ | 448 s |
-| navigateurs-web | ouverte | 92 | 50 | 1 | 0 | 6 / 58 / 11305 | 10 | 60 | 21 | 1 | ✅ | 1 s |
-| polices-d-ecriture | ouverte | 302 | 100 | 0 | 0 | 1 / 31 / 5513 | 103 | 180 | 19 | 0 | ✅ | 151 s |
-| couleurs | ouverte | 247 | 100 | 0 | 0 | 1 / 163 / 3801 | 17 | 141 | 89 | 0 | ✅ | 133 s |
-| modeles-peugeot | ouverte | 191 | 60 | 0 | 0 | 5 / 66 / 4685 | 18 | 107 | 66 | 0 | ✅ | 3 s |
-| modeles-renault | ouverte | 169 | 60 | 0 | 0 | 6 / 624 / 5170 | 2 | 59 | 108 | 0 | ✅ | 1 s |
+| algorithmes | ouverte | 829 | 200 | 0 | 0 | 2 / 50 / 6017 | 188 | 509 | 132 | 0 | ✅ | 155 s |
+| systemes-d-exploitation | ouverte | 663 | 100 | 0 | 0 | 1 / 46 / 10018 | 161 | 400 | 102 | 0 | ✅ | 2077 s |
+| distributions-linux | ouverte | 232 | 100 | 0 | 0 | 2 / 40 / 2759 | 60 | 133 | 39 | 0 | ✅ | 245 s |
+| navigateurs-web | ouverte | 92 | 50 | 0 | 0 | 6 / 58 / 11305 | 10 | 60 | 21 | 1 | ✅ | 122 s |
+| polices-d-ecriture | ouverte | 302 | 100 | 0 | 0 | 1 / 31 / 5513 | 103 | 180 | 19 | 0 | ✅ | 15 s |
+| couleurs | ouverte | 246 | 100 | 0 | 0 | 1 / 163 / 3801 | 17 | 141 | 88 | 0 | ✅ | 5 s |
+| modeles-peugeot | ouverte | 191 | 60 | 0 | 0 | 5 / 66 / 4685 | 18 | 107 | 66 | 0 | ✅ | 242 s |
+| modeles-renault | ouverte | 169 | 60 | 0 | 0 | 6 / 624 / 5170 | 2 | 59 | 108 | 0 | ✅ | 126 s |
 | modeles-citroen | ouverte | 86 | 50 | 0 | 0 | 13 / 734 / 7212 | 1 | 24 | 61 | 0 | ✅ | 5 s |
-| avions-de-ligne | ouverte | 408 | 200 | 1 | 0 | 3 / 113 / 16318 | 54 | 225 | 128 | 1 | ✅ | 5 s |
-| avions-de-chasse | ouverte | 755 | 300 | 7 | 0 | 2 / 51 / 62033 | 174 | 444 | 135 | 2 | ✅ | 7 s |
-| paquebots | ouverte | 692 | 100 | 0 | 0 | 2 / 39 / 22077 | 149 | 458 | 83 | 2 | ✅ | 5 s |
+| avions-de-ligne | ouverte | 408 | 200 | 1 | 0 | 3 / 113 / 16318 | 54 | 225 | 128 | 1 | ✅ | 2 s |
+| avions-de-chasse | ouverte | 755 | 300 | 7 | 0 | 2 / 51 / 62033 | 174 | 444 | 135 | 2 | ✅ | 5 s |
+| paquebots | ouverte | 693 | 100 | 0 | 0 | 2 / 38 / 22077 | 150 | 458 | 83 | 2 | ✅ | 4 s |
 | presidents-etats-unis | fermee | 45 | 40 | 0 | 0 | 1242 / 4745 / 174433 | 0 | 0 | 30 | 15 | ✅ | 1 s |
 | monarques-anglais-et-britanniques | fermee | 53 | 50 | 0 | 0 | 624 / 5013 / 48028 | 0 | 0 | 41 | 12 | ✅ | 1 s |
 | prix-nobel-chimie | fermee | 200 | 100 | 0 | 0 | 3 / 36 / 59086 | 21 | 159 | 19 | 1 | ✅ | 2 s |
-| prix-nobel-medecine | fermee | 235 | 100 | 0 | 0 | 6 / 41 / 8912 | 33 | 170 | 32 | 0 | ✅ | 2 s |
-| prix-nobel-paix | fermee | 142 | 60 | 1 | 0 | 11 / 398 / 40518 | 4 | 57 | 73 | 8 | ✅ | 1 s |
-| laureats-prix-goncourt | fermee | 123 | 80 | 0 | 0 | 42 / 905 / 100703 | 0 | 36 | 77 | 10 | ✅ | 1 s |
-| ballon-d-or | fermee | 48 | 40 | 0 | 0 | 556 / 5999 / 287356 | 0 | 0 | 35 | 13 | ✅ | 0 s |
+| prix-nobel-medecine | fermee | 235 | 100 | 0 | 0 | 6 / 41 / 8912 | 33 | 170 | 32 | 0 | ✅ | 8 s |
+| prix-nobel-paix | fermee | 142 | 60 | 1 | 0 | 11 / 398 / 40518 | 4 | 57 | 73 | 8 | ✅ | 7 s |
+| laureats-prix-goncourt | fermee | 123 | 80 | 0 | 0 | 42 / 905 / 100703 | 0 | 36 | 77 | 10 | ✅ | 7 s |
+| ballon-d-or | fermee | 48 | 40 | 0 | 0 | 556 / 5999 / 287356 | 0 | 0 | 35 | 13 | ✅ | 1 s |
 | champions-du-monde-f1 | fermee | 36 | 30 | 0 | 0 | 744 / 3275 / 96645 | 0 | 0 | 26 | 10 | ✅ | 0 s |
-| champions-du-monde-echecs | fermee | 39 | 30 | 0 | 0 | 15 / 222 / 10895 | 2 | 20 | 17 | 0 | ✅ | 1 s |
-| pieces-de-moliere | fermee | 36 | 25 | 1 | 0 | 8 / 258 / 4985 | 2 | 16 | 18 | 0 | ✅ | 235 s |
-| pieces-de-shakespeare | fermee | 45 | 30 | 0 | 0 | 19 / 254 / 10446 | 0 | 23 | 22 | 0 | ✅ | 1 s |
-| albums-de-tintin | fermee | 26 | 20 | 0 | 0 | 186 / 1064 / 4889 | 0 | 1 | 25 | 0 | ✅ | 0 s |
-| albums-d-asterix | fermee | 42 | 30 | 0 | 0 | 5 / 493 / 1712 | 1 | 1 | 40 | 0 | ✅ | 0 s |
-| albums-studio-des-beatles | fermee | 30 | 20 | 0 | 0 | 17 / 201 / 3550 | 0 | 17 | 13 | 0 | ✅ | 0 s |
-| oscars-du-meilleur-film | fermee | 98 | 80 | 0 | 0 | 100 / 2368 / 88239 | 0 | 10 | 84 | 4 | ✅ | 234 s |
-| palmes-d-or | fermee | 83 | 60 | 0 | 0 | 28 / 1182 / 12652 | 0 | 6 | 76 | 1 | ✅ | 136 s |
-| cesars-du-meilleur-film | fermee | 53 | 40 | 0 | 0 | 303 / 2116 / 15422 | 0 | 0 | 49 | 4 | ✅ | 0 s |
-| regions-de-france | fermee | 20 | 15 | 0 | 0 | 4899 / 11440 / 30609 | 0 | 0 | 10 | 10 | ✅ | 135 s |
-| etats-des-etats-unis | fermee | 50 | 45 | 0 | 0 | 3176 / 5259 / 15618 | 0 | 0 | 45 | 5 | ✅ | 5 s |
-| pays-union-europeenne | fermee | 27 | 25 | 0 | 0 | 1434 / 15841 / 165936 | 0 | 0 | 5 | 22 | ✅ | 1 s |
-| pays-d-afrique | fermee | 54 | 50 | 0 | 0 | 3981 / 11581 / 149697 | 0 | 0 | 23 | 31 | ✅ | 1 s |
-| pays-d-asie | fermee | 48 | 40 | 0 | 0 | 3978 / 13431 / 156346 | 0 | 0 | 18 | 30 | ✅ | 2 s |
+| champions-du-monde-echecs | fermee | 40 | 30 | 0 | 0 | 15 / 228 / 10895 | 2 | 20 | 18 | 0 | ✅ | 1 s |
+| pieces-de-moliere | fermee | 36 | 25 | 1 | 0 | 8 / 258 / 4985 | 2 | 16 | 18 | 0 | ✅ | 1 s |
+| pieces-de-shakespeare | fermee | 45 | 30 | 0 | 0 | 19 / 254 / 10446 | 0 | 23 | 22 | 0 | ✅ | 2 s |
+| albums-de-tintin | fermee | 26 | 20 | 0 | 0 | 186 / 1064 / 4889 | 0 | 1 | 25 | 0 | ✅ | 1 s |
+| albums-d-asterix | fermee | 42 | 30 | 0 | 0 | 5 / 493 / 1712 | 1 | 1 | 40 | 0 | ✅ | 1 s |
+| albums-studio-des-beatles | fermee | 30 | 20 | 0 | 0 | 17 / 201 / 3550 | 0 | 17 | 13 | 0 | ✅ | 1 s |
+| oscars-du-meilleur-film | fermee | 98 | 80 | 0 | 0 | 100 / 2368 / 88239 | 0 | 10 | 84 | 4 | ✅ | 1 s |
+| palmes-d-or | fermee | 83 | 60 | 0 | 0 | 28 / 1182 / 12652 | 0 | 6 | 76 | 1 | ✅ | 1 s |
+| cesars-du-meilleur-film | fermee | 53 | 40 | 0 | 0 | 303 / 2116 / 15422 | 0 | 0 | 49 | 4 | ✅ | 1 s |
+| regions-de-france | fermee | 21 | 15 | 0 | 0 | 1174 / 10327 / 30609 | 0 | 0 | 11 | 10 | ✅ | 1 s |
+| etats-des-etats-unis | fermee | 50 | 45 | 0 | 0 | 3176 / 5259 / 15618 | 0 | 0 | 45 | 5 | ✅ | 1 s |
+| pays-union-europeenne | fermee | 27 | 25 | 0 | 0 | 1434 / 15841 / 165936 | 0 | 0 | 5 | 22 | ✅ | 16 s |
+| pays-d-afrique | fermee | 54 | 50 | 0 | 0 | 3981 / 11581 / 149697 | 0 | 0 | 23 | 31 | ✅ | 16 s |
+| pays-d-asie | fermee | 48 | 40 | 0 | 0 | 3978 / 13431 / 156346 | 0 | 0 | 18 | 30 | ✅ | 16 s |
 | pays-d-amerique-du-sud | fermee | 12 | 12 | 0 | 0 | 7491 / 12891 / 25406 | 0 | 0 | 4 | 8 | ✅ | 1 s |
 | cantons-suisses | fermee | 26 | 24 | 0 | 0 | 615 / 1099 / 5753 | 0 | 0 | 26 | 0 | ✅ | 1 s |
 | lander-allemands | fermee | 16 | 15 | 0 | 0 | 476 / 2308 / 8843 | 0 | 0 | 16 | 0 | ✅ | 1 s |
@@ -246,30 +246,53 @@ Généré le 2026-12-07T12:44:30.996Z. Fenêtre de vues : mois de 2026-11 (dump 
 Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membre existe mais le joueur ne peut pas deviner son titre (alias à ajouter) ; « absent » : la source a un trou (`include` ou requête à revoir).
 
 - **emissions-tv-francaises** : « envoyé spécial » (présent sous : Mon envoyé spécial)
-- **tableaux-de-monet** : « impression, soleil levant » (absent)
 - **poissons** : « saumon atlantique » (présent sous : Saumon de l'Atlantique)
 
 ## Avertissements par catégorie
 
-- **communes-bretagne** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql)
-- **communes-occitanie** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql)
+- **communes-grand-est** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **communes-pays-de-la-loire** : données du run précédent conservées (1228 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **communes-ile-de-france** : réussie au second essai (premier essai : The operation was aborted due to timeout)
+- **communes-bourgogne-franche-comte** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **peintres-francais-xixe** : données du run précédent conservées (5841 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **films-americains-annees-1980** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **series-francaises** : données du run précédent conservées (2082 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **marques-automobiles** : données du run précédent conservées (1199 membres, instantané 2026-11-30) : HTTP 504 https://query.wikidata.org/sparql
+- **oeuvres-victor-hugo** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
 - **rois-de-france** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **presidents-republique-francaise** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
-- **planetes-et-planetes-naines** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
-- **pays-membres-onu** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql) ; aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
+- **elements-chimiques** : réussie au second essai (premier essai : HTTP 502 https://query.wikidata.org/sparql)
+- **planetes-et-planetes-naines** : données du run précédent conservées (13 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **constellations** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **pays-membres-onu** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **departements-francais** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
-- **signes-du-zodiaque** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
-- **races-de-chats** : réussie au second essai (premier essai : HTTP 502 https://query.wikidata.org/sparql)
-- **iles-francaises** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql)
-- **monnaies** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql)
+- **signes-du-zodiaque** : réussie au second essai (premier essai : HTTP 502 https://query.wikidata.org/sparql) ; aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
+- **races-de-chats** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **musees-de-france** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **rues-de-paris** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **monuments-historiques-paris** : données du run précédent conservées (927 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **etats-disparus** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
 - **marechaux-de-france** : include inutile, déjà membre : Sébastien Le Prestre de Vauban
 - **chefs-du-gouvernement-francais** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
+- **explorateurs** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **astronautes** : données du run précédent conservées (749 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **films-louis-de-funes** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **journaux-et-magazines-francais** : données du run précédent conservées (758 membres, instantané 2026-11-30) : HTTP 502 https://query.wikidata.org/sparql
+- **nouvelles-de-maupassant** : données du run précédent conservées (330 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **romans-de-simenon** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **mangas** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
 - **animes** : include inutile, déjà membre : Saint Seiya (série télévisée d'animation)
-- **sports** : réussie au second essai (premier essai : HTTP 502 https://query.wikidata.org/sparql)
-- **navigateurs-web** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql)
+- **tableaux-de-monet** : données du run précédent conservées (132 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **tableaux-de-van-gogh** : données du run précédent conservées (125 membres, instantané 2026-11-30) : The operation was aborted due to timeout
+- **clubs-de-football-francais** : données du run précédent conservées (763 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **theoremes** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **algorithmes** : données du run précédent conservées (829 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **systemes-d-exploitation** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
+- **navigateurs-web** : données du run précédent conservées (92 membres, instantané 2026-11-30) : HTTP 500 https://query.wikidata.org/sparql
+- **polices-d-ecriture** : réussie au second essai (premier essai : HTTP 500 https://query.wikidata.org/sparql)
 - **presidents-etats-unis** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **monarques-anglais-et-britanniques** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
-- **ballon-d-or** : réussie au second essai (premier essai : HTTP 504 https://query.wikidata.org/sparql) ; aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
+- **ballon-d-or** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **champions-du-monde-f1** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **cesars-du-meilleur-film** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
 - **regions-de-france** : aucun membre confidentiel ou fantôme : catégorie peu intéressante à jouer
@@ -370,6 +393,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 ### 🏘️ Une commune de Bretagne (`communes-bretagne`)
 
 - Les plus consultés : Rennes (15481), Saint-Malo (10962), Brest (10625), Lorient (8675), Vannes (8648)
+- Absents du dump, retirés (échantillon) : Audierne-Esquibien
 
 ### 🏘️ Une commune de Normandie (`communes-normandie`)
 
@@ -417,7 +441,6 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Claude Monet (21721), Paul Cézanne (18782), Jean Cocteau (14092), Gustave Fayet (13793), Sarah Bernhardt (13747)
 - Fantômes (≤ 10 vues) : A.W. Just (9), Abel Boulineau (6), Abel Damourette (3), Abel-François Lucas (7), Achille Bligny (5)
-- Absents du dump, retirés (échantillon) : Édouard Marsal, Eugène François Fines, Louis Montégut
 
 ### 🎬 Un film français des années 1990 (`films-francais-annees-1990`)
 
@@ -431,13 +454,12 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Blue Velvet (54034), Cluedo (film) (29695), Blade Runner (film) (20483), Une saison blanche et sèche (film) (20073), Elephant Man (film) (10853)
 - Fantômes (≤ 10 vues) : '68 (film) (10), A Great Wall (4), À la poursuite du soleil d'or (9), A Portrait of Giselle (9), A Sinful Life (4)
 - Retirés (échantillon) : Alice in Wonderland: A Musical Porno [bloque]
-- Absents du dump, retirés (échantillon) : Le Samouraï noir
+- Absents du dump, retirés (échantillon) : Slayground (film, 1983), Le Samouraï noir
 
 ### 📺 Une série télévisée française (`series-francaises`)
 
 - Les plus consultés : La Comtesse de Monte-Cristo (349372), Les Disparus des Argonnes (246654), Campus Drivers (236389), Star Academy (France) (99058), Lupin (série télévisée, 2021) (89132)
 - Fantômes (≤ 10 vues) : Authentik (web-série) (8), Aux frontières de la Chine (7), Bouge-toi (9), Les Mariages d'Agathe (10), Ma super croisière (7)
-- Absents du dump, retirés (échantillon) : 'Oro, Une simple pilule
 
 ### 🕹️ Un jeu vidéo sorti en 1998 (`jeux-video-1998`)
 
@@ -449,7 +471,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Jefe (2408), Destin (album) (2102), NI (album de Ninho) (2079), L'École du micro d'argent (1794), La Fuite en avant (album) (1639)
 - Fantômes (≤ 10 vues) : À l'aube (album) (5), À prendre ou à laisser (album) (10), Again (album de Marwa Loud) (9), Anthologie 1991-2004 (6), Au clair de la rue (10)
-- Absents du dump, retirés (échantillon) : Adios Bahamas, La Fouine et Laouni, Œuvre d'un banlieusard
+- Absents du dump, retirés (échantillon) : Adios Bahamas, La Fouine et Laouni, Du pain et des jeux (album), Œuvre d'un banlieusard
 
 ### 🎲 Un jeu de société (`jeux-de-societe`)
 
@@ -474,7 +496,6 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Chevrolet (26981), Stellantis (20525), Bugatti (14034), Cupra (marque) (11273), MG Motor (10992)
 - Fantômes (≤ 10 vues) : ACOMA (7), Africar (9), Air Navigation and Engineering Company (6), ALP (Leroux-Pisart) (4), Alta (véhicules) (9)
-- Absents du dump, retirés (échantillon) : Ebro (Motor Ibérica)
 
 ### 📚 Une œuvre de Victor Hugo (`oeuvres-victor-hugo`)
 
@@ -490,13 +511,13 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Ulysse (45707), Calypso (26789), Agamemnon (22241), Athéna (18333), Minotaure (17514)
 - Fantômes (≤ 10 vues) : Actor fils d'Azée (9), Adraste fils de Mérops (5), Alalcoménée (5), Alciménès (6), Amaryncée (10)
 - Retirés (échantillon) : Liste des divinités de la mythologie grecque [technique], Liste des personnages déifiés dans la mythologie grecque [technique], Liste de créatures fantastiques de la mythologie grecque [technique]
-- Absents du dump, retirés (échantillon) : Epicourios, Lycée (épiclèse)
+- Absents du dump, retirés (échantillon) : Epicourios, Lycée (épiclèse), Sibylle hellespontine
 
 ### 🐦 Un oiseau (nom vernaculaire) (`oiseaux`)
 
 - Les plus consultés : Canard d'Eaton (78082), Étourneau sansonnet (20866), Tourte voyageuse (15872), Dodo (oiseau) (13289), Casoar à casque (13039)
 - Fantômes (≤ 10 vues) : Acanthize (9), Acanthize troglodyte (10), Alapi à tête nue (8), Alapi plombé (7), Amarante des rochers (9)
-- Absents du dump, retirés (échantillon) : Colapte élégant
+- Absents du dump, retirés (échantillon) : Colapte élégant, Gravelot tibétain, Bécassin à bec court, Chevalier culblanc, Chevalier criard, Sterne africaine, Goéland d'Amérique, Pouillot à pattes sombres
 
 ### 🐕 Une race de chien (`races-de-chiens`)
 
@@ -589,7 +610,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Kaki (33044), Feijoa sellowiana (12979), Clémentine (8479), Annona cherimola (7783), Jacquier (7202)
 - Fantômes (≤ 10 vues) : Acanthosyris spinescens (6), Acioa edulis (3), Acioa guianensis (10), Amélanchier de Fernald (6), Aubletella macoucou (10)
 - Retirés (échantillon) : Liste de fruits comestibles [technique], Liste des espèces d'amélanchiers [technique], Liste des fruits du Brésil [technique]
-- Absents du dump, retirés (échantillon) : Pommes de Savoie, Poires de Savoie
+- Absents du dump, retirés (échantillon) : Pommes de Savoie, Poires de Savoie, Korlan
 
 ### 🥕 Un légume ou une plante potagère (`legumes`)
 
@@ -633,7 +654,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Cheval de Przewalski (2896), Frison (cheval) (2571), Mustang (cheval) (1685), Appaloosa (1608), Poney (1594)
 - Fantômes (≤ 10 vues) : Acatenango (cheval) (8), Alcock's Arabian (9), Alexander Goldrun (9), Alpha Centauri (cheval) (9), Alysheba (7)
 - Retirés (échantillon) : Liste de races chevalines [technique], Liste de chevaux de course [technique], Liste des races chevalines de France [technique], Liste des races chevalines d'Italie [technique], Liste des races de chevaux japonaises éteintes [technique]
-- Absents du dump, retirés (échantillon) : Sakura Bakushin O, Biwa Hayahide
+- Absents du dump, retirés (échantillon) : Sakura Bakushin O, Biwa Hayahide, Altesse Royale (cheval), Sunline
 
 ### 🐈 Une race de chat (`races-de-chats`)
 
@@ -649,7 +670,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Île Clipperton (31553), La Réunion (26926), Corse (16789), Tahiti (12579), Saint-Martin (île) (8015)
 - Fantômes (≤ 10 vues) : Atoll du Portail (8), Atoll Pelotas (5), Banc de Plassac (4), Banc de Saint-Estèphe (8), Banc Portland (9)
-- Absents du dump, retirés (échantillon) : Îlet à Toiroux
+- Absents du dump, retirés (échantillon) : Îlet à Toiroux, Île Pomègues
 
 ### 💧 Un lac de France (`lacs-de-france`)
 
@@ -660,7 +681,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 ### 🗼 Un phare français (`phares-de-france`)
 
 - Les plus consultés : Phare d'Ar-Men (2032), Phare de Cordouan (1388), Phare de l'île Vierge (1007), Phare d'Eckmühl (1006), Phare du Tévennec (978)
-- Fantômes (≤ 10 vues) : Balise des Morées (6), Feu du port de Saint-Cast (10), Phare aéronautique de Saint-Witz (10), Phare de l'anse à la Barque (8), Phare de Longoni (9)
+- Fantômes (≤ 10 vues) : Ancien phare de Deauville (8), Balise des Morées (6), Feu du port de Saint-Cast (10), Phare aéronautique de Saint-Witz (10), Phare de l'anse à la Barque (8)
 
 ### ⛪ Une cathédrale de France (`cathedrales-de-france`)
 
@@ -680,7 +701,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Château de Versailles (10794), Château de Chambord (8764), Château d'Esclignac (6532), Château des Vives-Eaux (6502), Château de Vaux-le-Vicomte (6410)
 - Fantômes (≤ 10 vues) : Ancien château des Étangs (9), Ancien rendez-vous de chasse des ducs de Rohan (7), Camp de Gènes (5), Castel Huelen (4), Castelsoutro de Vic (10)
-- Absents du dump, retirés (échantillon) : Château d'Andron
+- Absents du dump, retirés (échantillon) : Château du Dréneuc, Château de Coulon (Graçay), Château d'Andron
 
 ### 🕳️ Une grotte de France (`grottes-de-france`)
 
@@ -738,7 +759,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Château de Versailles (10794), Musée du Louvre (9961), Catacombes de Paris (8011), Musée d'Orsay (7534), Château de Fontainebleau (4231)
 - Fantômes (≤ 10 vues) : Ancien abri du marin (Île de Sein, 1906) (10), Aréna (Écault) (6), Art42 (9), Association Azzedine Alaïa (3), Astrorama (9)
-- Absents du dump, retirés (échantillon) : Espace Métal, Musée des artistes vivants, Maison de la baie de Somme et de l'Oiseau
+- Absents du dump, retirés (échantillon) : Musée de l'Épopée de l'Industrie et de l'Aéronautique, Espace Métal, Musée des artistes vivants, Maison de la baie de Somme et de l'Oiseau
 
 ### 🚏 Une rue de Paris (`rues-de-paris`)
 
@@ -768,7 +789,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Français (25101), Anglais (12108), Arabe (9212), Roumain (8663), Latin (8232)
 - Fantômes (≤ 10 vues) : 'Auhelawa (6), A'ou (10), Abadi (langue) (10), Abaknon (9), Abanyom (10)
-- Absents du dump, retirés (échantillon) : Vieil hongrois
+- Absents du dump, retirés (échantillon) : Olutsotso, Vieil hongrois
 
 ### 🏘️ Une commune de Corse (`communes-corse`)
 
@@ -802,6 +823,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Maximilien de Robespierre (44984), Georges Jacques Danton (15396), Jean-Paul Marat (10838), Nicolas de Condorcet (8722), Louis-Philippe d'Orléans (1747-1793) (8020)
 - Fantômes (≤ 10 vues) : Albert Sallengros (10), Alexandre Edme David-Delisle (10), Alexandre Legot (6), Alexis Joseph Vermon (8), Alexis-Joseph Bouillerot-Demarsenne (9)
 - Retirés (échantillon) : Liste des membres de la Convention nationale par département [technique], Liste des membres de la Convention nationale [technique]
+- Absents du dump, retirés (échantillon) : Pierre Michel (homme politique, 1753-1838)
 
 ### ⚔️ Une bataille des guerres napoléoniennes (`batailles-napoleoniennes`)
 
@@ -824,7 +846,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Nicolas Hulot (42190), Karl Bushby (39108), Michael Rockefeller (35418), Christophe Colomb (30476), Fernand de Magellan (14766)
 - Fantômes (≤ 10 vues) : A. Maufroid (3), Abacuk Pricket (6), Abraham Blauvelt (10), Abraham Bristow (3), Abraham van Pere (6)
-- Absents du dump, retirés (échantillon) : Theodoric Valeton, Cornelis Gijsbert Gerrit Jan van Steenis, José Quiroga Méndez, Juan Fernández (navigateur portugais), Ignacio de Arteaga, John Ainsworth Horrocks, John Jackson Oakden
+- Absents du dump, retirés (échantillon) : Theodoric Valeton, Jerónimo de Ortal, Cornelis Gijsbert Gerrit Jan van Steenis, José Quiroga Méndez, Juan Fernández (navigateur portugais), Ignacio de Arteaga, John Ainsworth Horrocks, John Jackson Oakden
 
 ### 🏺 Un philosophe de la Grèce antique (`philosophes-grece-antique`)
 
@@ -841,6 +863,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Le Chat (film) (40940), Fedora (film) (36446), Cadavres exquis (32149), L'Aile ou la Cuisse (18218), Z (film, 1969) (17624)
 - Fantômes (≤ 10 vues) : 500 Grammes de foie de veau (6), A. Constant (6), Allégorie (film, 1974) (7), Alléluia défie l'Ouest (6), Boubou cravate (10)
 - Retirés (échantillon) : Sarabande porno [bloque], Le Journal d'un suicidé [bloque]
+- Absents du dump, retirés (échantillon) : L'Adoption (film, 1979), La Mémoire courte (film, 1979)
 
 ### 🎬 Un film français des années 1980 (`films-francais-annees-1980`)
 
@@ -868,14 +891,14 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Les Pleins Pouvoirs (69849), Sur la route de Madison (42178), Des hommes d'influence (29980), La Ligne verte (film) (28198), Le Silence des agneaux (film) (14832)
 - Fantômes (≤ 10 vues) : A Great Day in Harlem (film) (7), À Odessa, il fait beau, mais il pleut à Little Odessa (5), A Pirate Anthology Treasure (3), A Year and a Half in the Life of Metallica (6), Aaron Gillespie Will Make You a Star (9)
 - Retirés (échantillon) : Suicide Club (film, 1997) [bloque], Suicide Kings [bloque], The World's Biggest Gang Bang III – The Houston 620 [bloque]
-- Absents du dump, retirés (échantillon) : Secret défense (téléfilm, 1996)
+- Absents du dump, retirés (échantillon) : Austin Powers (film), Legion of the Night, Secret défense (téléfilm, 1996)
 
 ### 🧞 Un film d'animation (`films-d-animation`)
 
 - Les plus consultés : Astérix : Le Royaume de Nubie (29101), Billie : À la croisée des mondes (25681), Flow (film, 2024) (17948), Le Corset (15032), Le Drôle de Noël de Scrooge (12223)
-- Fantômes (≤ 10 vues) : (Fool Time) Job (4), 3 Ring Wing-Ding (4), 750 000 000 d'années avant Jésus-Christ (8), A Cartoonist's Nightmare (7), À chacun son crooner (7)
+- Fantômes (≤ 10 vues) : (Fool Time) Job (4), 3 Ring Wing-Ding (4), A Cartoonist's Nightmare (7), À chacun son crooner (7), A Coy Decoy (7)
 - Retirés (échantillon) : The Suicide Sheik [bloque], Suicide Squad : Le Prix de l'enfer [bloque]
-- Absents du dump, retirés (échantillon) : Pour une poignée de noisettes, Une régate mouvementée, Léo, le chant des océans, Carmen, l'oiseau rebelle, Pour une poignée de conserves, .hack//Liminality, I Like Mountain Music, Un ringard sur le ring
+- Absents du dump, retirés (échantillon) : Pour une poignée de noisettes, Le Visage du Führer, Angry Birds : La Grande Envolée, La Chauve-souris sans peur et sans reproche, Robin déboires, Attention aux jouets, Une régate mouvementée, Les Simpson contre le futur, le film
 
 ### 🤪 Un film avec Louis de Funès (`films-louis-de-funes`)
 
@@ -931,16 +954,16 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 ### 📺 Une série télévisée américaine (`series-americaines`)
 
-- Les plus consultés : Le Seigneur des anneaux : Les Anneaux de pouvoir (144236), MobLand (86326), The Body (61989), Dr Death (46321), VisionQuest (43557)
+- Les plus consultés : Le Seigneur des anneaux : Les Anneaux de pouvoir (144236), The Body (61989), Dr Death (46321), VisionQuest (43557), From (40370)
 - Fantômes (≤ 10 vues) : 2gether, ze groupe (9), All About Lizzie (8), All-New Dennis the Menace (10), Allen Gregory (9), Alone Together (série télévisée) (8)
-- Absents du dump, retirés (échantillon) : So Help Me Todd, Trinity (série télévisée, 2026), The Age of Innocence (série télévisée), Kennedy (série télévisée), Discretion, Scarlett Holmes, Submission (série télévisée), Dieu, le Diable et Bob
+- Absents du dump, retirés (échantillon) : So Help Me Todd, Le meurtre de JonBenét Ramsey, Trinity (série télévisée, 2026), The Age of Innocence (série télévisée), Kennedy (série télévisée), Discretion, Scarlett Holmes, Poser (série télévisée)
 
 ### 🐭 Une série télévisée d'animation (`series-d-animation`)
 
 - Les plus consultés : Miraculous : Les Aventures de Ladybug et Chat Noir (12816), PAW Patrol : La Pat' Patrouille (12267), South Park (11075), Les Mystérieuses Cités d'or (série télévisée d'animation, 1982) (10773), Les Simpson (9584)
 - Fantômes (≤ 10 vues) : .hack//Roots (1), .hack//SIGN (2), All-New Dennis the Menace (10), Allen Gregory (9), Aquarion Logos (8)
 - Retirés (échantillon) : Suicide Squad Isekai [bloque], Liste des épisodes de Goku no daibōken [technique]
-- Absents du dump, retirés (échantillon) : Umamusume: Pretty Derby (série télévisée d'animation), .hack//Liminality, Dieu, le Diable et Bob, Hulk et les Agents du SMASH, Ren & Stimpy "Adult Party Cartoon"
+- Absents du dump, retirés (échantillon) : Umamusume: Pretty Derby (série télévisée d'animation), .hack//Liminality, Dieu, le Diable et Bob, Hulk et les Agents du SMASH, Ren & Stimpy "Adult Party Cartoon", Yashahime: Princess Half-Demon
 
 ### 🎙️ Une émission de télévision française (`emissions-tv-francaises`)
 
@@ -973,14 +996,14 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Jean-Sébastien Bach (12092), Antonio Vivaldi (10293), Georg Friedrich Haendel (5523), Jean-Baptiste Lully (5106), Jean-Philippe Rameau (3575)
 - Fantômes (≤ 10 vues) : (1814) Bach (10), (3826) Handel (5), (4040) Purcell (1), (4246) Telemann (3), (4330) Vivaldi (4)
 - Retirés (échantillon) : Liste de compositeurs de la période baroque [technique], Liste de compositeurs anglais de l'époque baroque [technique]
-- Absents du dump, retirés (échantillon) : Johann Friedrich Gottlieb Beckmann, Georg Bleyer, Johann-Sebastian-Bach-Institut
+- Absents du dump, retirés (échantillon) : Johann Friedrich Gottlieb Beckmann, Georg Bleyer, Heinrich Bokemeyer, Johann-Sebastian-Bach-Institut
 
 ### 🎻 Un compositeur de la période romantique (`compositeurs-romantiques`)
 
 - Les plus consultés : George Sand (33813), Frédéric Chopin (16917), Ludwig van Beethoven (16683), Franz Liszt (10337), Piotr Ilitch Tchaïkovski (9885)
 - Fantômes (≤ 10 vues) : (1059) Mussorgskia (1), (10820) Offenbach (7), (1818) Brahms (5), (2047) Smetana (6), (2055) Dvořák (7)
 - Retirés (échantillon) : Liste des œuvres d'Hector Berlioz [technique], Tentative de suicide de Piotr Tchaïkovski [bloque], Liste des œuvres d'Antonín Dvořák [technique], Liste des œuvres de Marie Jaëll [technique], Liste de compositeurs de la période romantique [technique]
-- Absents du dump, retirés (échantillon) : Polibio Fumagalli, Bernardo Bittoni, Max Bendix, George John Bennett, Musée Carl Maria von Weber
+- Absents du dump, retirés (échantillon) : Polibio Fumagalli, Bernardo Bittoni, Emil Bohnke, Oskar Bolck, Max Bendix, George John Bennett, Musée Carl Maria von Weber
 
 ### 🦊 Une fable de La Fontaine (`fables-de-la-fontaine`)
 
@@ -1035,7 +1058,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : One Piece (22965), Naruto (13032), Les Mystérieuses Cités d'or (série télévisée d'animation, 1982) (10773), Ulysse 31 (9409), Si tu tends l'oreille (9405)
 - Fantômes (≤ 10 vues) : .hack//Roots (1), .hack//SIGN (2), Aos (film) (8), Aquarion Logos (8), Avenger (série télévisée d'animation) (6)
 - Retirés (échantillon) : Suicide Squad Isekai [bloque], Liste des épisodes de Goku no daibōken [technique]
-- Absents du dump, retirés (échantillon) : Umamusume: Pretty Derby (série télévisée d'animation), .hack//Liminality
+- Absents du dump, retirés (échantillon) : Umamusume: Pretty Derby (série télévisée d'animation), .hack//Liminality, Yashahime: Princess Half-Demon
 
 ### 🌹 Une chanson interprétée par Édith Piaf (`chansons-edith-piaf`)
 
@@ -1051,7 +1074,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Stupeflip (57121), Justice (groupe) (45388), Feu! Chatterton (22419), Téléphone (groupe) (19100), Daft Punk (18091)
 - Fantômes (≤ 10 vues) : Aching Beauty (9), Archemia (3), Aubertignac (2), AUM (groupe) (5), Belladonna 9ch (8)
-- Absents du dump, retirés (échantillon) : Aubert'n'Ko, Adkin, Ed Warner's Cage, Pure Obsessions and Red Nights
+- Absents du dump, retirés (échantillon) : Aubert'n'Ko, Adkin, Fin de siècle (groupe), Ed Warner's Cage, Pure Obsessions and Red Nights
 
 ### 🎤 Un rappeur ou une rappeuse française (`rappeurs-francais`)
 
@@ -1088,13 +1111,12 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : La Nuit étoilée (1888) (14740), L'Origine du monde (10090), Le Déjeuner sur l'herbe (6884), Un enterrement à Ornans (4797), Olympia (Manet) (3657)
 - Fantômes (≤ 10 vues) : Chaumières à Berneval (7), L'air était embrasé (9), La Fileuse aux anémones (9), La Grammaire (Sérusier) (9), Les Dames du café Wepler (8)
-- Absents du dump, retirés (échantillon) : Portrait de Jean Daurelle, Portrait de Charles Frederick Worth, Le Garçon au chat, Les Muses (Denis), Ambroise Vollard (musée d'Orsay)
+- Absents du dump, retirés (échantillon) : Portrait de Jean Daurelle, Portrait de Charles Frederick Worth, Grand Nu, Herculanum, 23 août, an 79, Le Garçon au chat, Les Muses (Denis), Ambroise Vollard (musée d'Orsay), Côte Saint-Denis à Pontoise
 
 ### 🪷 Un tableau de Claude Monet (`tableaux-de-monet`)
 
 - Les plus consultés : Le Bassin aux nymphéas, harmonie verte (2050), Série des Cathédrales de Rouen (1921), La Gare Saint-Lazare (1846), Les Coquelicots (1736), La Pie (1577)
 - Fantômes (≤ 10 vues) : Maisons sur l'Achterzaan (9), Michel Monet au pompon (10)
-- Absents du dump, retirés (échantillon) : Impression, Soleil levant
 
 ### 🌻 Un tableau de Vincent van Gogh (`tableaux-de-van-gogh`)
 
@@ -1143,7 +1165,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 - Les plus consultés : Thor (11116), Loki (série télévisée) (6523), Odin (6317), Loki (3896), Valkyrie (3654)
 - Fantômes (≤ 10 vues) : Beli (géant) (7), Falhófnir (1), Freyfaxi (4), Garðrofa (2), Gersimi (7)
 - Retirés (échantillon) : Liste des jötnar [technique], Liste des noms d'Odin [technique], Liste des noms de Thor [technique], (240) Vanadis [exclu], (299) Thora [exclu], (328) Gudrun [exclu], (351) Yrsa [exclu], (76) Freia [exclu]
-- Absents du dump, retirés (échantillon) : Gyllir
+- Absents du dump, retirés (échantillon) : Māra (mythologie), Gyllir
 
 ### 👾 Un jeu vidéo sorti en 1992 (`jeux-video-1992`)
 
@@ -1214,7 +1236,6 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Paris Saint-Germain Football Club (46906), Équipe de France de football (31744), Paris Football Club (27062), Olympique de Marseille (25340), Football Club des Girondins de Bordeaux (22736)
 - Fantômes (≤ 10 vues) : Amicale sportive muretaine (féminines) (4), AS Mantes (5), AS Prix-lès-Mézières (2), ASPTT Mâcon (4), Association de la jeunesse de Petite-Île (10)
-- Absents du dump, retirés (échantillon) : CS Louhans, Entente Charnay et Mâcon 71, Football Club de Mâcon, Union sportive de Charnay, Union sportive de Reipertswiller
 
 ### 🏟️ Un stade en France (`stades-de-france`)
 
@@ -1277,7 +1298,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Hypothèse de Riemann (201566), Théorème de Thalès (13705), Théorème de Pythagore (8463), Conjecture de Poincaré (5074), Dernier théorème de Fermat (4602)
 - Fantômes (≤ 10 vues) : Borne de Chapman-Robbins (7), Borne de Gilbert-Varshamov (7), Borne du singleton (8), Conjecture de Haken virtuelle (8), Conjecture de Milnor (théorie des nœuds) (9)
-- Absents du dump, retirés (échantillon) : Second théorème de Ptolémée
+- Absents du dump, retirés (échantillon) : Cercle de Hart, Second théorème de Ptolémée, Théorème de Prandtl-Batchelor
 
 ### ✒️ Une figure de style (`figures-de-style`)
 
@@ -1307,7 +1328,6 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Bitcoin (6017), Rasoir d'Ockham (5810), MP3 (3914), Algorithme de Dijkstra (3237), Méthode de Monte-Carlo (3177)
 - Fantômes (≤ 10 vues) : 3-Way (9), Accumulateur (cryptographie) (4), Algorithme Carvalho et Roucairol (10), Algorithme d'Apostolico-Giancarlo (4), Algorithme de Baeza-Yates-Gonnet (8)
-- Absents du dump, retirés (échantillon) : AdaGrad
 
 ### 💽 Un système d'exploitation (`systemes-d-exploitation`)
 
@@ -1323,7 +1343,6 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 - Les plus consultés : Google Chrome (11305), Qwant (5402), Mozilla Firefox (4642), Ecosia (3907), Brave (navigateur web) (3433)
 - Fantômes (≤ 10 vues) : Cello (navigateur) (8), Internet Explorer Mobile (10), Kazehakase (9), NetPositive (10), Shiira (6)
-- Retirés (échantillon) : Wikipédia:Huggle [technique]
 
 ### 🔤 Une police d'écriture (`polices-d-ecriture`)
 
@@ -1403,7 +1422,7 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 ### ♟️ Un champion ou une championne du monde d'échecs (`champions-du-monde-echecs`)
 
-- Les plus consultés : Magnus Carlsen (10895), Bobby Fischer (7405), Garry Kasparov (7366), Dommaraju Gukesh (3085), Anatoli Karpov (1860)
+- Les plus consultés : Magnus Carlsen (10895), Bobby Fischer (7405), Garry Kasparov (7366), Javokhir Sindarov (3757), Dommaraju Gukesh (3085)
 
 ### 🎭 Une pièce de Molière (`pieces-de-moliere`)
 
@@ -1487,17 +1506,17 @@ Réponses du champ `expect` que l'app refuserait. « Présent sous » : le membr
 
 ## Calendrier (14 premiers jours)
 
-- 2026-12-07 (j52) : regions-de-france, tableaux-d-orsay, stations-metro-paris, monuments-historiques-paris, paradoxes
-- 2026-12-08 (j53) : oscars-du-meilleur-film, biais-cognitifs, patisseries-et-desserts, groupes-de-musique-francais, theoremes
-- 2026-12-09 (j54) : prix-nobel-medecine, jeux-video-mario, personnages-marvel, polices-d-ecriture, deputes-de-la-convention
-- 2026-12-10 (j55) : constellations, modeles-citroen, systemes-d-exploitation, races-de-poules, fruits
-- 2026-12-11 (j56) : capitales, mythologie-grecque, mammiferes, albums-rap-francais, deserts
-- 2026-12-12 (j57) : empereurs-romains, communes-bourgogne-franche-comte, personnages-disney, films-truffaut, jeux-de-cartes · locale
-- 2026-12-13 (j58) : etats-des-etats-unis, chateaux-de-france, vainqueurs-tour-d-italie, cocktails, fromages-francais · moins-consulte
 - 2026-12-14 (j59) : pays-union-europeenne, genres-musicaux, divinites-egyptiennes, series-americaines, stations-thermales-france
-- 2026-12-15 (j60) : signes-du-zodiaque, personnages-de-tintin, series-de-bande-dessinee, jeux-video-2007, nouvelles-de-maupassant
-- 2026-12-16 (j61) : ballon-d-or, films-belmondo, stades-de-france, jeux-zelda, mythologie-nordique
-- 2026-12-17 (j62) : provinces-et-territoires-canada, langages-de-programmation, sports, films-jean-gabin, langues
-- 2026-12-18 (j63) : pieces-de-moliere, series-francaises, arbres, jeux-video-2001, modeles-renault
-- 2026-12-19 (j64) : departements-francais, communes-outre-mer, films-francais-annees-1970, sondes-spatiales, races-bovines · locale
-- 2026-12-20 (j65) : communautes-autonomes-espagne, animes, sommets-2000-france, danses, pates-alimentaires · moins-consulte
+- 2026-12-15 (j60) : signes-du-zodiaque, jeux-video-2001, groupes-de-musique-francais, jeux-de-cartes, contes-de-grimm
+- 2026-12-16 (j61) : laureats-prix-goncourt, films-catherine-deneuve, mammiferes, sports, jeux-zelda
+- 2026-12-17 (j62) : communautes-autonomes-espagne, instruments-de-musique, stades-de-france, films-alain-delon, langues
+- 2026-12-18 (j63) : pieces-de-moliere, series-francaises, theoremes, ouvertures-aux-echecs, modeles-renault
+- 2026-12-19 (j64) : capitales, communes-corse, films-francais-annees-1970, figures-de-style, cocktails · locale
+- 2026-12-20 (j65) : provinces-et-territoires-canada, festivals-en-france, cols-de-france, personnages-marvel, patisseries-et-desserts · moins-consulte
+- 2026-12-21 (j66) : elements-chimiques, albums-johnny-hallyday, unites-de-mesure, fables-de-la-fontaine, jeux-video-mario
+- 2026-12-22 (j67) : lander-allemands, films-francais-annees-1990, paquebots, deputes-de-la-convention, danses
+- 2026-12-23 (j68) : pays-d-asie, iles-francaises, couleurs, animes, stations-de-ski-france
+- 2026-12-24 (j69) : presidents-etats-unis, autoroutes-de-france, fromages-francais, races-de-poules, sommets-2000-france
+- 2026-12-25 (j70) : albums-studio-des-beatles, confiseries, monnaies, etats-disparus, films-godard
+- 2026-12-26 (j71) : prix-nobel-paix, communes-grand-est, races-de-chevaux, iles-grecques, internationaux-francais-football · locale
+- 2026-12-27 (j72) : palmes-d-or, algorithmes, mangas, romans-de-simenon, sauces · moins-consulte

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T12:44:30.996Z",
+  "generatedAt": "2026-12-14T18:37:11.931Z",
   "snapshot": "2026-11-30",
   "window": {
     "kind": "month",
@@ -113,7 +113,7 @@
       "emoji": "⛷️",
       "type": "ouverte",
       "theme": null,
-      "size": 219,
+      "size": 220,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q130003 ; wdt:P17 wd:Q142 .\"},[],[],[\"Les Arcs (Savoie)\"]]",
@@ -125,7 +125,7 @@
       "emoji": "🚵",
       "type": "ouverte",
       "theme": null,
-      "size": 670,
+      "size": 671,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q133056 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -197,7 +197,7 @@
       "emoji": "🏘️",
       "type": "ouverte",
       "theme": "locale",
-      "size": 1202,
+      "size": 1201,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q484170 ; wdt:P131+ wd:Q12130 .\\nFILTER NOT EXISTS { ?item wdt:P576 ?fin }\"},[],[]]",
@@ -285,7 +285,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q484170 ; wdt:P131+ wd:Q16994 .\\nFILTER NOT EXISTS { ?item wdt:P576 ?fin }\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "communes-ile-de-france",
@@ -333,7 +333,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P106 wd:Q1028181 ; wdt:P27 wd:Q142 ; wdt:P569 ?naissance .\\nFILTER(?naissance >= \\\"1800-01-01T00:00:00Z\\\"^^xsd:dateTime && ?naissance < \\\"1900-01-01T00:00:00Z\\\"^^xsd:dateTime)\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "films-francais-annees-1990",
@@ -369,7 +369,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q5398426 ; wdt:P495 wd:Q142 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "jeux-video-1998",
@@ -413,7 +413,7 @@
       "emoji": "🎻",
       "type": "ouverte",
       "theme": null,
-      "size": 1434,
+      "size": 1435,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Sous-classes (piano, violon…) et non instances : les instances sont des instruments nommés\\n# (« Davidoff (violon Stradivarius) »), et aucune réponse évidente n'en faisait partie.\\n?item wdt:P279+ wd:Q34379 .\"},[],[]]",
@@ -441,7 +441,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q786820 .\"},[],[],[\"Peugeot\",\"Tesla (entreprise)\",\"Bugatti\"]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "oeuvres-victor-hugo",
@@ -609,7 +609,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Les 8 planètes et les 5 planètes naines reconnues par l'UAI (Cérès, Pluton, Éris, Hauméa, Makémaké).\\nVALUES ?item { wd:Q308 wd:Q313 wd:Q2 wd:Q111 wd:Q319 wd:Q193 wd:Q324 wd:Q332\\n               wd:Q596 wd:Q339 wd:Q611 wd:Q1121 wd:Q1128 }\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "constellations",
@@ -809,7 +809,7 @@
       "emoji": "🐎",
       "type": "ouverte",
       "theme": null,
-      "size": 1423,
+      "size": 1425,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"category\",\"categories\":[\"Race chevaline\"],\"depth\":2},[],[]]",
@@ -845,7 +845,7 @@
       "emoji": "🏝️",
       "type": "ouverte",
       "theme": null,
-      "size": 1258,
+      "size": 1259,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q23442 ; wdt:P17 wd:Q142 .\"},[],[],[\"Corse\"]]",
@@ -869,7 +869,7 @@
       "emoji": "🗼",
       "type": "ouverte",
       "theme": null,
-      "size": 268,
+      "size": 269,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q39715 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -917,7 +917,7 @@
       "emoji": "🏯",
       "type": "ouverte",
       "theme": null,
-      "size": 7425,
+      "size": 7426,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Châteaux forts (Q23413) et châteaux de plaisance (Q751876).\\n{ ?item wdt:P31/wdt:P279* wd:Q23413 } UNION { ?item wdt:P31/wdt:P279* wd:Q751876 }\\n?item wdt:P17 wd:Q142 .\"},[],[]]",
@@ -929,7 +929,7 @@
       "emoji": "🕳️",
       "type": "ouverte",
       "theme": null,
-      "size": 456,
+      "size": 457,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q35509 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -941,7 +941,7 @@
       "emoji": "🌋",
       "type": "ouverte",
       "theme": null,
-      "size": 1308,
+      "size": 1316,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q8072 .\"},[],[],[\"Stromboli\"]]",
@@ -989,7 +989,7 @@
       "emoji": "🌉",
       "type": "ouverte",
       "theme": null,
-      "size": 1553,
+      "size": 1554,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q12280 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -1037,7 +1037,7 @@
       "emoji": "🖼️",
       "type": "ouverte",
       "theme": null,
-      "size": 2091,
+      "size": 2093,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q33506 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -1049,7 +1049,7 @@
       "emoji": "🚏",
       "type": "ouverte",
       "theme": null,
-      "size": 5091,
+      "size": 5092,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q79007 ; wdt:P131+ wd:Q90 .\"},[],[]]",
@@ -1065,7 +1065,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P1435 ?statut ; wdt:P131+ wd:Q90 .\\nVALUES ?statut { wd:Q10387684 wd:Q10387575 }\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "etats-disparus",
@@ -1073,7 +1073,7 @@
       "emoji": "🏳️",
       "type": "ouverte",
       "theme": null,
-      "size": 2476,
+      "size": 2477,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q3024240 .\"},[],[]]",
@@ -1097,7 +1097,7 @@
       "emoji": "🗣️",
       "type": "ouverte",
       "theme": null,
-      "size": 4061,
+      "size": 4062,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Langues avec un code ISO 639-3 : le breton, le basque ou l'espéranto ne sont pas des instances\\n# directes de « langue » dans Wikidata, mais de ses sous-classes.\\n?item wdt:P31/wdt:P279* wd:Q34770 ; wdt:P220 ?iso .\"},[],[]]",
@@ -1181,7 +1181,7 @@
       "emoji": "📜",
       "type": "ouverte",
       "theme": null,
-      "size": 805,
+      "size": 802,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"category\",\"categories\":[\"Député de la Convention nationale\"],\"depth\":1},[],[]]",
@@ -1229,7 +1229,7 @@
       "emoji": "🧭",
       "type": "ouverte",
       "theme": null,
-      "size": 3849,
+      "size": 3853,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P106 wd:Q11900058 ; wdt:P31 wd:Q5 .\"},[],[]]",
@@ -1257,7 +1257,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P106 wd:Q11631 ; wdt:P31 wd:Q5 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "films-francais-annees-1970",
@@ -1265,7 +1265,7 @@
       "emoji": "🎬",
       "type": "ouverte",
       "theme": null,
-      "size": 1589,
+      "size": 1587,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q11424 ; wdt:P495 wd:Q142 ; wdt:P577 ?sortie .\\nFILTER(?sortie >= \\\"1970-01-01T00:00:00Z\\\"^^xsd:dateTime && ?sortie < \\\"1980-01-01T00:00:00Z\\\"^^xsd:dateTime)\"},[],[]]",
@@ -1313,7 +1313,7 @@
       "emoji": "🎥",
       "type": "ouverte",
       "theme": null,
-      "size": 2909,
+      "size": 2908,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q11424 ; wdt:P495 wd:Q30 ; wdt:P577 ?sortie .\\nFILTER(?sortie >= \\\"1990-01-01T00:00:00Z\\\"^^xsd:dateTime && ?sortie < \\\"2000-01-01T00:00:00Z\\\"^^xsd:dateTime)\"},[],[]]",
@@ -1325,7 +1325,7 @@
       "emoji": "🧞",
       "type": "ouverte",
       "theme": null,
-      "size": 4305,
+      "size": 4275,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q202866 .\"},[],[]]",
@@ -1469,7 +1469,7 @@
       "emoji": "📺",
       "type": "ouverte",
       "theme": null,
-      "size": 5348,
+      "size": 5346,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q5398426 ; wdt:P495 wd:Q30 .\"},[],[]]",
@@ -1481,7 +1481,7 @@
       "emoji": "🐭",
       "type": "ouverte",
       "theme": null,
-      "size": 2486,
+      "size": 2487,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q581714 .\"},[],[]]",
@@ -1529,7 +1529,7 @@
       "emoji": "📻",
       "type": "ouverte",
       "theme": null,
-      "size": 384,
+      "size": 385,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q14350 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -1545,7 +1545,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"{ ?item wdt:P31/wdt:P279* wd:Q11032 } UNION { ?item wdt:P31/wdt:P279* wd:Q41298 }\\n?item wdt:P17 wd:Q142 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "compositeurs-baroques",
@@ -1593,7 +1593,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P50 wd:Q9327 ; wdt:P31/wdt:P279* wd:Q7725634 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "romans-de-simenon",
@@ -1661,7 +1661,7 @@
       "emoji": "💬",
       "type": "ouverte",
       "theme": null,
-      "size": 7229,
+      "size": 7230,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q14406742 .\"},[],[],[\"Les Schtroumpfs\"]]",
@@ -1685,7 +1685,7 @@
       "emoji": "🍙",
       "type": "ouverte",
       "theme": null,
-      "size": 1294,
+      "size": 1292,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Séries d'animation japonaises (Q63952888) et anime au sens large (films compris) : Q1107 seul\\n# ramenait surtout des films, sans les séries que tout le monde cite.\\n{ ?item wdt:P31/wdt:P279* wd:Q63952888 } UNION { ?item wdt:P31/wdt:P279* wd:Q1107 }\"},[],[],[\"Naruto\",\"One Piece\",\"Sailor Moon\",\"Saint Seiya (série télévisée d'animation)\"]]",
@@ -1721,7 +1721,7 @@
       "emoji": "🎶",
       "type": "ouverte",
       "theme": null,
-      "size": 1304,
+      "size": 1305,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q215380 ; wdt:P495 wd:Q142 .\"},[],[]]",
@@ -1733,7 +1733,7 @@
       "emoji": "🎤",
       "type": "ouverte",
       "theme": null,
-      "size": 373,
+      "size": 372,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P106 wd:Q2252262 ; wdt:P27 wd:Q142 ; wdt:P31 wd:Q5 .\"},[],[]]",
@@ -1745,7 +1745,7 @@
       "emoji": "😂",
       "type": "ouverte",
       "theme": null,
-      "size": 409,
+      "size": 410,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Humoriste ou humoriste de scène (Kev Adams n'a que le second).\\nVALUES ?metier { wd:Q245068 wd:Q18545066 }\\n?item wdt:P106 ?metier ; wdt:P27 wd:Q142 ; wdt:P31 wd:Q5 .\"},[],[]]",
@@ -1757,7 +1757,7 @@
       "emoji": "🎵",
       "type": "ouverte",
       "theme": null,
-      "size": 2255,
+      "size": 2254,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q188451 .\"},[],[]]",
@@ -1781,7 +1781,7 @@
       "emoji": "🎪",
       "type": "ouverte",
       "theme": null,
-      "size": 852,
+      "size": 856,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q132241 ; wdt:P17 wd:Q142 .\"},[],[]]",
@@ -1805,7 +1805,7 @@
       "emoji": "🕰️",
       "type": "ouverte",
       "theme": null,
-      "size": 483,
+      "size": 481,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q3305213 ; wdt:P195 wd:Q23402 .\"},[],[]]",
@@ -1821,7 +1821,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q3305213 ; wdt:P170 wd:Q296 .\"},[],[],[\"La Gare Saint-Lazare\",\"Série des Cathédrales de Rouen\"]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "tableaux-de-van-gogh",
@@ -1833,7 +1833,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q3305213 ; wdt:P170 wd:Q5582 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "mouvements-artistiques",
@@ -2033,7 +2033,7 @@
       "emoji": "⚽",
       "type": "ouverte",
       "theme": null,
-      "size": 1119,
+      "size": 1120,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"category\",\"categories\":[\"Footballeur international français\",\"Footballeuse internationale française\"],\"depth\":0},[],[]]",
@@ -2061,7 +2061,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q476028 ; wdt:P17 wd:Q142 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "stades-de-france",
@@ -2213,7 +2213,7 @@
       "emoji": "🏺",
       "type": "ouverte",
       "theme": null,
-      "size": 393,
+      "size": 392,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"category\",\"categories\":[\"Locution ou expression latine\"],\"depth\":0},[],[],[\"Mens sana in corpore sano\"]]",
@@ -2253,7 +2253,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q8366 .\"},[],[],[\"Transformation de Fourier rapide\"]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "systemes-d-exploitation",
@@ -2289,7 +2289,7 @@
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q6368 .\"},[],[]]",
-      "recovered": false
+      "recovered": true
     },
     {
       "id": "polices-d-ecriture",
@@ -2309,7 +2309,7 @@
       "emoji": "🎨",
       "type": "ouverte",
       "theme": null,
-      "size": 247,
+      "size": 246,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"# Instances de sous-classes de couleur : « Rouge » est une couleur primaire, « Orange » une\\n# couleur secondaire, absentes des instances directes.\\n?item wdt:P31/wdt:P279* wd:Q1075 .\"},[],[]]",
@@ -2381,7 +2381,7 @@
       "emoji": "🚢",
       "type": "ouverte",
       "theme": null,
-      "size": 692,
+      "size": 693,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31/wdt:P279* wd:Q2055880 .\"},[],[]]",
@@ -2489,7 +2489,7 @@
       "emoji": "♟️",
       "type": "fermee",
       "theme": null,
-      "size": 39,
+      "size": 40,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"category\",\"categories\":[\"Champion du monde d'échecs\",\"Championne du monde d'échecs\"],\"depth\":0},[],[]]",
@@ -2597,7 +2597,7 @@
       "emoji": "🗺️",
       "type": "fermee",
       "theme": null,
-      "size": 20,
+      "size": 21,
       "eligible": true,
       "validated": null,
       "sourceHash": "[{\"kind\":\"sparql\",\"where\":\"?item wdt:P31 wd:Q36784 .\\nFILTER NOT EXISTS { ?item wdt:P576 ?fin }\"},[],[]]",
